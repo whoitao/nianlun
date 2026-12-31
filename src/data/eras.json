@@ -1,0 +1,8292 @@
+[
+  {
+    "id": "gonghe",
+    "name": "共和",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "gonghe",
+    "firstYear": -841,
+    "lastYear": -828,
+    "countBaseYear": -841,
+    "note": "周厉王奔彘，周公、召公二相行政，号「共和」。共和元年为前841年，十四年宣王即位。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-xuanwang",
+    "name": "周宣王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-xuanwang",
+    "firstYear": -827,
+    "lastYear": -782,
+    "countBaseYear": -827,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-youwang",
+    "name": "周幽王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-youwang",
+    "firstYear": -781,
+    "lastYear": -771,
+    "countBaseYear": -781,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-pingwang",
+    "name": "周平王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-pingwang",
+    "firstYear": -770,
+    "lastYear": -720,
+    "countBaseYear": -770,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-huanwang",
+    "name": "周桓王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-huanwang",
+    "firstYear": -719,
+    "lastYear": -697,
+    "countBaseYear": -719,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-zhuangwang",
+    "name": "周庄王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-zhuangwang",
+    "firstYear": -696,
+    "lastYear": -682,
+    "countBaseYear": -696,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周莊王"
+    ]
+  },
+  {
+    "id": "zhou-xiwang",
+    "name": "周釐王",
+    "kind": "ruler",
+    "aliases": [
+      "周僖王"
+    ],
+    "regimeId": "zhou",
+    "rulerId": "zhou-xiwang",
+    "firstYear": -681,
+    "lastYear": -677,
+    "countBaseYear": -681,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-huiwang",
+    "name": "周惠王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-huiwang",
+    "firstYear": -676,
+    "lastYear": -652,
+    "countBaseYear": -676,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-xiangwang",
+    "name": "周襄王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-xiangwang",
+    "firstYear": -651,
+    "lastYear": -619,
+    "countBaseYear": -651,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-qingwang",
+    "name": "周顷王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-qingwang",
+    "firstYear": -618,
+    "lastYear": -613,
+    "countBaseYear": -618,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周頃王"
+    ]
+  },
+  {
+    "id": "zhou-kuangwang",
+    "name": "周匡王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-kuangwang",
+    "firstYear": -612,
+    "lastYear": -607,
+    "countBaseYear": -612,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-dingwang",
+    "name": "周定王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-dingwang",
+    "firstYear": -606,
+    "lastYear": -586,
+    "countBaseYear": -606,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-jianwang",
+    "name": "周简王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-jianwang",
+    "firstYear": -585,
+    "lastYear": -572,
+    "countBaseYear": -585,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周簡王"
+    ]
+  },
+  {
+    "id": "zhou-lingwang",
+    "name": "周灵王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-lingwang",
+    "firstYear": -571,
+    "lastYear": -545,
+    "countBaseYear": -571,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周靈王"
+    ]
+  },
+  {
+    "id": "zhou-jingwang",
+    "name": "周景王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-jingwang",
+    "firstYear": -544,
+    "lastYear": -520,
+    "countBaseYear": -544,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-daowang",
+    "name": "周悼王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-daowang",
+    "firstYear": -520,
+    "lastYear": -520,
+    "countBaseYear": -520,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-jingwang2",
+    "name": "周敬王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-jingwang2",
+    "firstYear": -519,
+    "lastYear": -476,
+    "countBaseYear": -519,
+    "note": "敬王卒年有前477、前476两说，此处取前476年（元王元年为前475年）。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-yuanwang",
+    "name": "周元王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-yuanwang",
+    "firstYear": -475,
+    "lastYear": -469,
+    "countBaseYear": -475,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-zhendingwang",
+    "name": "周贞定王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-zhendingwang",
+    "firstYear": -468,
+    "lastYear": -441,
+    "countBaseYear": -468,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周貞定王"
+    ]
+  },
+  {
+    "id": "zhou-aiwang",
+    "name": "周哀王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-aiwang",
+    "firstYear": -441,
+    "lastYear": -441,
+    "countBaseYear": -441,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-siwang",
+    "name": "周思王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-siwang",
+    "firstYear": -441,
+    "lastYear": -441,
+    "countBaseYear": -441,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-kaowang",
+    "name": "周考王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-kaowang",
+    "firstYear": -440,
+    "lastYear": -426,
+    "countBaseYear": -440,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "週考王"
+    ]
+  },
+  {
+    "id": "zhou-weiliewang",
+    "name": "周威烈王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-weiliewang",
+    "firstYear": -425,
+    "lastYear": -402,
+    "countBaseYear": -425,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-anwang",
+    "name": "周安王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-anwang",
+    "firstYear": -401,
+    "lastYear": -376,
+    "countBaseYear": -401,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-liewang",
+    "name": "周烈王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-liewang",
+    "firstYear": -375,
+    "lastYear": -369,
+    "countBaseYear": -375,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhou-xianwang",
+    "name": "周显王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-xianwang",
+    "firstYear": -368,
+    "lastYear": -321,
+    "countBaseYear": -368,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周顯王"
+    ]
+  },
+  {
+    "id": "zhou-shenliangwang",
+    "name": "周慎靓王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-shenliangwang",
+    "firstYear": -320,
+    "lastYear": -315,
+    "countBaseYear": -320,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "周慎靚王"
+    ]
+  },
+  {
+    "id": "zhou-nanwang",
+    "name": "周赧王",
+    "kind": "ruler",
+    "regimeId": "zhou",
+    "rulerId": "zhou-nanwang",
+    "firstYear": -314,
+    "lastYear": -256,
+    "countBaseYear": -314,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-zhong",
+    "name": "秦仲",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-zhong",
+    "firstYear": -844,
+    "lastYear": -822,
+    "countBaseYear": -844,
+    "note": "秦仲元年为前844年；前841年（共和元年）为秦仲四年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-zhuanggong",
+    "name": "秦庄公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-zhuanggong",
+    "firstYear": -821,
+    "lastYear": -778,
+    "countBaseYear": -821,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦莊公"
+    ]
+  },
+  {
+    "id": "qin-xianggong",
+    "name": "秦襄公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-xianggong",
+    "firstYear": -777,
+    "lastYear": -766,
+    "countBaseYear": -777,
+    "note": "前771年犬戎杀周幽王，襄公将兵救周、护送平王东迁，始列为诸侯。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-wengong",
+    "name": "秦文公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-wengong",
+    "firstYear": -765,
+    "lastYear": -716,
+    "countBaseYear": -765,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-ninggong",
+    "name": "秦宁公",
+    "kind": "ruler",
+    "aliases": [
+      "秦宪公",
+      "秦寧公",
+      "秦憲公"
+    ],
+    "regimeId": "qin-guo",
+    "rulerId": "qin-ninggong",
+    "firstYear": -715,
+    "lastYear": -704,
+    "countBaseYear": -715,
+    "note": "史记作秦宁公，亦作秦宪公。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-chuzi",
+    "name": "秦出子",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-chuzi",
+    "firstYear": -703,
+    "lastYear": -698,
+    "countBaseYear": -703,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-wugong",
+    "name": "秦武公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-wugong",
+    "firstYear": -697,
+    "lastYear": -678,
+    "countBaseYear": -697,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-degong",
+    "name": "秦德公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-degong",
+    "firstYear": -677,
+    "lastYear": -676,
+    "countBaseYear": -677,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-xuangong",
+    "name": "秦宣公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-xuangong",
+    "firstYear": -675,
+    "lastYear": -664,
+    "countBaseYear": -675,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-chenggong",
+    "name": "秦成公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-chenggong",
+    "firstYear": -663,
+    "lastYear": -660,
+    "countBaseYear": -663,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-mugong",
+    "name": "秦穆公",
+    "kind": "ruler",
+    "aliases": [
+      "秦缪公",
+      "秦繆公"
+    ],
+    "regimeId": "qin-guo",
+    "rulerId": "qin-mugong",
+    "firstYear": -659,
+    "lastYear": -621,
+    "countBaseYear": -659,
+    "note": "史记又作秦缪公。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-kanggong",
+    "name": "秦康公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-kanggong",
+    "firstYear": -620,
+    "lastYear": -609,
+    "countBaseYear": -620,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-gonggong",
+    "name": "秦共公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-gonggong",
+    "firstYear": -608,
+    "lastYear": -604,
+    "countBaseYear": -608,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-huanggong",
+    "name": "秦桓公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-huanggong",
+    "firstYear": -603,
+    "lastYear": -577,
+    "countBaseYear": -603,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-jinggong",
+    "name": "秦景公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-jinggong",
+    "firstYear": -576,
+    "lastYear": -537,
+    "countBaseYear": -576,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-aigong",
+    "name": "秦哀公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-aigong",
+    "firstYear": -536,
+    "lastYear": -501,
+    "countBaseYear": -536,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-huigong",
+    "name": "秦惠公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-huigong",
+    "firstYear": -500,
+    "lastYear": -492,
+    "countBaseYear": -500,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-daogong",
+    "name": "秦悼公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-daogong",
+    "firstYear": -491,
+    "lastYear": -477,
+    "countBaseYear": -491,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-ligonggong",
+    "name": "秦厉共公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-ligonggong",
+    "firstYear": -476,
+    "lastYear": -443,
+    "countBaseYear": -476,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦厲共公"
+    ]
+  },
+  {
+    "id": "qin-zaogong",
+    "name": "秦躁公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-zaogong",
+    "firstYear": -442,
+    "lastYear": -429,
+    "countBaseYear": -442,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-huaigong",
+    "name": "秦怀公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-huaigong",
+    "firstYear": -428,
+    "lastYear": -425,
+    "countBaseYear": -428,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦懷公"
+    ]
+  },
+  {
+    "id": "qin-linggong",
+    "name": "秦灵公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-linggong",
+    "firstYear": -424,
+    "lastYear": -415,
+    "countBaseYear": -424,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦靈公"
+    ]
+  },
+  {
+    "id": "qin-jiangong",
+    "name": "秦简公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-jiangong",
+    "firstYear": -414,
+    "lastYear": -400,
+    "countBaseYear": -414,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦簡公"
+    ]
+  },
+  {
+    "id": "qin-houhuigong",
+    "name": "秦后惠公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-houhuigong",
+    "firstYear": -399,
+    "lastYear": -387,
+    "countBaseYear": -399,
+    "note": "史称秦惠公，为与春秋秦惠公（前500—前492）区分，此处称秦后惠公。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦後惠公"
+    ]
+  },
+  {
+    "id": "qin-chugong",
+    "name": "秦出公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-chugong",
+    "firstYear": -386,
+    "lastYear": -385,
+    "countBaseYear": -386,
+    "note": "亦称秦出子；与春秋秦出子（前703—前698）非一人。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-xiangong",
+    "name": "秦献公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-xiangong",
+    "firstYear": -384,
+    "lastYear": -362,
+    "countBaseYear": -384,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦獻公"
+    ]
+  },
+  {
+    "id": "qin-xiaogong",
+    "name": "秦孝公",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-xiaogong",
+    "firstYear": -361,
+    "lastYear": -338,
+    "countBaseYear": -361,
+    "note": "任用商鞅变法，秦国由弱转强。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-huiwenwang",
+    "name": "秦惠文王",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-huiwenwang",
+    "firstYear": -337,
+    "lastYear": -311,
+    "countBaseYear": -337,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-wuwang",
+    "name": "秦武王",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-wuwang",
+    "firstYear": -310,
+    "lastYear": -307,
+    "countBaseYear": -310,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-zhaoxiangwang",
+    "name": "秦昭襄王",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-zhaoxiangwang",
+    "firstYear": -306,
+    "lastYear": -251,
+    "countBaseYear": -306,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-xiaowenwang",
+    "name": "秦孝文王",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-xiaowenwang",
+    "firstYear": -250,
+    "lastYear": -250,
+    "countBaseYear": -250,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-zhuangxiangwang",
+    "name": "秦庄襄王",
+    "kind": "ruler",
+    "regimeId": "qin-guo",
+    "rulerId": "qin-zhuangxiangwang",
+    "firstYear": -249,
+    "lastYear": -247,
+    "countBaseYear": -249,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "秦莊襄王"
+    ]
+  },
+  {
+    "id": "qin-zhengwang",
+    "name": "秦王政",
+    "kind": "ruler",
+    "regimeId": "qin",
+    "rulerId": "yingzheng",
+    "firstYear": -246,
+    "lastYear": -222,
+    "countBaseYear": -246,
+    "note": "嬴政即秦王位后纪年，元年为前246年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-shihuang",
+    "name": "秦始皇",
+    "kind": "ruler",
+    "regimeId": "qin",
+    "rulerId": "yingzheng",
+    "firstYear": -221,
+    "lastYear": -210,
+    "countBaseYear": -246,
+    "note": "沿用秦王政纪年计数，二十六年即前221年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qin-ershi",
+    "name": "秦二世",
+    "kind": "ruler",
+    "regimeId": "qin",
+    "rulerId": "huhai",
+    "firstYear": -209,
+    "lastYear": -207,
+    "countBaseYear": -209,
+    "note": "元年为前209年，三年而亡。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "han-gaozu",
+    "name": "汉高祖",
+    "kind": "ruler",
+    "regimeId": "xihan",
+    "rulerId": "liubang",
+    "firstYear": -206,
+    "lastYear": -195,
+    "countBaseYear": -206,
+    "note": "前206年为汉元年（称汉王），前202年称帝。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢高祖"
+    ]
+  },
+  {
+    "id": "han-huidi",
+    "name": "汉惠帝",
+    "kind": "ruler",
+    "regimeId": "xihan",
+    "rulerId": "liuying",
+    "firstYear": -194,
+    "lastYear": -188,
+    "countBaseYear": -194,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢惠帝"
+    ]
+  },
+  {
+    "id": "han-gaohou",
+    "name": "汉高后",
+    "kind": "ruler",
+    "regimeId": "xihan",
+    "rulerId": "lvzhi",
+    "firstYear": -187,
+    "lastYear": -180,
+    "countBaseYear": -187,
+    "note": "吕后临朝称制，史表以高后纪年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢高後"
+    ]
+  },
+  {
+    "id": "han-wendi",
+    "name": "汉文帝",
+    "kind": "ruler",
+    "regimeId": "xihan",
+    "rulerId": "liuheng",
+    "firstYear": -179,
+    "lastYear": -157,
+    "countBaseYear": -179,
+    "note": "在位期间曾改元（后元），仍以皇帝纪年计数。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢文帝"
+    ]
+  },
+  {
+    "id": "han-jingdi",
+    "name": "汉景帝",
+    "kind": "ruler",
+    "regimeId": "xihan",
+    "rulerId": "liuqi",
+    "firstYear": -156,
+    "lastYear": -141,
+    "countBaseYear": -156,
+    "note": "在位期间曾改元（中元、后元），仍以皇帝纪年计数。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢景帝"
+    ]
+  },
+  {
+    "id": "jianyuan",
+    "name": "建元",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -140,
+    "lastYear": -135,
+    "note": "中国历史上第一个年号，汉武帝始创。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanguang",
+    "name": "元光",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -134,
+    "lastYear": -129,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanshuo",
+    "name": "元朔",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -128,
+    "lastYear": -123,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanshou",
+    "name": "元狩",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -122,
+    "lastYear": -117,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanding",
+    "name": "元鼎",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -116,
+    "lastYear": -111,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanfeng",
+    "name": "元封",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -110,
+    "lastYear": -105,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taichu",
+    "name": "太初",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -104,
+    "lastYear": -101,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianhan",
+    "name": "天汉",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -100,
+    "lastYear": -97,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天漢"
+    ]
+  },
+  {
+    "id": "taishi",
+    "name": "太始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -96,
+    "lastYear": -93,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenghe",
+    "name": "征和",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -92,
+    "lastYear": -89,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "徵和"
+    ]
+  },
+  {
+    "id": "houyuan",
+    "name": "后元",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuche",
+    "firstYear": -88,
+    "lastYear": -87,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "後元"
+    ]
+  },
+  {
+    "id": "shiyuan",
+    "name": "始元",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liufuling",
+    "firstYear": -86,
+    "lastYear": -80,
+    "note": "始元七年（前80年）二月改元元凤。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanfeng-zhao",
+    "name": "元凤",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liufuling",
+    "firstYear": -80,
+    "lastYear": -75,
+    "note": "始元七年（前80年）二月改元。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元鳳"
+    ]
+  },
+  {
+    "id": "yuanping",
+    "name": "元平",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liufuling",
+    "firstYear": -74,
+    "lastYear": -74,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "benshi",
+    "name": "本始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -73,
+    "lastYear": -70,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dijie",
+    "name": "地节",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -69,
+    "lastYear": -66,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "地節"
+    ]
+  },
+  {
+    "id": "yuankang",
+    "name": "元康",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -65,
+    "lastYear": -61,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shenjue",
+    "name": "神爵",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -61,
+    "lastYear": -58,
+    "note": "元康五年（前61年）三月改元神爵。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "wufeng",
+    "name": "五凤",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -57,
+    "lastYear": -54,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "五鳳"
+    ]
+  },
+  {
+    "id": "ganlu",
+    "name": "甘露",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -53,
+    "lastYear": -50,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huanglong",
+    "name": "黄龙",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxun",
+    "firstYear": -49,
+    "lastYear": -49,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "黃龍"
+    ]
+  },
+  {
+    "id": "chuyuan",
+    "name": "初元",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liushi",
+    "firstYear": -48,
+    "lastYear": -44,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongguang",
+    "name": "永光",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liushi",
+    "firstYear": -43,
+    "lastYear": -39,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianzhao",
+    "name": "建昭",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liushi",
+    "firstYear": -38,
+    "lastYear": -34,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingning",
+    "name": "竟宁",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liushi",
+    "firstYear": -33,
+    "lastYear": -33,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "竟寧"
+    ]
+  },
+  {
+    "id": "jianshi",
+    "name": "建始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -32,
+    "lastYear": -28,
+    "note": "建始五年（前28年）二月改元河平。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "heping",
+    "name": "河平",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -28,
+    "lastYear": -25,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yangshuo",
+    "name": "阳朔",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -24,
+    "lastYear": -21,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "陽朔"
+    ]
+  },
+  {
+    "id": "hongjia",
+    "name": "鸿嘉",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -20,
+    "lastYear": -17,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "鴻嘉"
+    ]
+  },
+  {
+    "id": "yongshi",
+    "name": "永始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -16,
+    "lastYear": -13,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanyan",
+    "name": "元延",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -12,
+    "lastYear": -9,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "suihe",
+    "name": "绥和",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuao",
+    "firstYear": -8,
+    "lastYear": -7,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "綏和"
+    ]
+  },
+  {
+    "id": "jianping",
+    "name": "建平",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxin",
+    "firstYear": -6,
+    "lastYear": -3,
+    "note": "建平二年（前5年）曾改元太初元将，数月后复称建平。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanshou-ai",
+    "name": "元寿",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liuxin",
+    "firstYear": -2,
+    "lastYear": -1,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元壽"
+    ]
+  },
+  {
+    "id": "yuanshi",
+    "name": "元始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "liukan",
+    "firstYear": 1,
+    "lastYear": 5,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "juzhe",
+    "name": "居摄",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "ruziying",
+    "firstYear": 6,
+    "lastYear": 8,
+    "note": "王莽居摄，孺子婴为皇太子。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "居攝"
+    ]
+  },
+  {
+    "id": "chushi",
+    "name": "初始",
+    "kind": "era",
+    "regimeId": "xihan",
+    "rulerId": "ruziying",
+    "firstYear": 8,
+    "lastYear": 8,
+    "note": "居摄三年（8年）十一月改元初始，同月王莽称帝。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shijianguo",
+    "name": "始建国",
+    "kind": "era",
+    "regimeId": "xin",
+    "rulerId": "wangmang",
+    "firstYear": 9,
+    "lastYear": 13,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "始建國"
+    ]
+  },
+  {
+    "id": "tianfeng",
+    "name": "天凤",
+    "kind": "era",
+    "regimeId": "xin",
+    "rulerId": "wangmang",
+    "firstYear": 14,
+    "lastYear": 19,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天鳳"
+    ]
+  },
+  {
+    "id": "dihuang",
+    "name": "地皇",
+    "kind": "era",
+    "regimeId": "xin",
+    "rulerId": "wangmang",
+    "firstYear": 20,
+    "lastYear": 23,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "gengshi",
+    "name": "更始",
+    "kind": "era",
+    "regimeId": "xuanhan",
+    "rulerId": "liuxuan",
+    "firstYear": 23,
+    "lastYear": 25,
+    "note": "更始帝刘玄年号；更始三年（25年）九月赤眉入长安，刘秀称帝。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianwu",
+    "name": "建武",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxiu",
+    "firstYear": 25,
+    "lastYear": 56,
+    "note": "建武三十二年（56年）四月改元建武中元。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianwu-zhongyuan",
+    "name": "建武中元",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxiu",
+    "firstYear": 56,
+    "lastYear": 57,
+    "note": "建武三十二年（56年）四月改元，仅行用二年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongping",
+    "name": "永平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhuang",
+    "firstYear": 58,
+    "lastYear": 75,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianchu",
+    "name": "建初",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuda",
+    "firstYear": 76,
+    "lastYear": 84,
+    "note": "建初九年（84年）八月改元元和。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanhe",
+    "name": "元和",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuda",
+    "firstYear": 84,
+    "lastYear": 87,
+    "note": "元和四年（87年）七月改元章和。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhanghe",
+    "name": "章和",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuda",
+    "firstYear": 87,
+    "lastYear": 88,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongyuan",
+    "name": "永元",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhao",
+    "firstYear": 89,
+    "lastYear": 105,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanxing",
+    "name": "元兴",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhao",
+    "firstYear": 105,
+    "lastYear": 105,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元興"
+    ]
+  },
+  {
+    "id": "yanping",
+    "name": "延平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liulong",
+    "firstYear": 106,
+    "lastYear": 106,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongchu",
+    "name": "永初",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhu",
+    "firstYear": 107,
+    "lastYear": 113,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanchu",
+    "name": "元初",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhu",
+    "firstYear": 114,
+    "lastYear": 119,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongning",
+    "name": "永宁",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhu",
+    "firstYear": 120,
+    "lastYear": 120,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永寧"
+    ]
+  },
+  {
+    "id": "jianguang",
+    "name": "建光",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhu",
+    "firstYear": 121,
+    "lastYear": 121,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanguang",
+    "name": "延光",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhu",
+    "firstYear": 122,
+    "lastYear": 125,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongjian",
+    "name": "永建",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubao",
+    "firstYear": 126,
+    "lastYear": 132,
+    "note": "永建七年（132年）三月改元阳嘉。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yangjia",
+    "name": "阳嘉",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubao",
+    "firstYear": 132,
+    "lastYear": 135,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "陽嘉"
+    ]
+  },
+  {
+    "id": "yonghe",
+    "name": "永和",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubao",
+    "firstYear": 136,
+    "lastYear": 141,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hanan",
+    "name": "汉安",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubao",
+    "firstYear": 142,
+    "lastYear": 144,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢安"
+    ]
+  },
+  {
+    "id": "jiankang",
+    "name": "建康",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubao",
+    "firstYear": 144,
+    "lastYear": 144,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongjia",
+    "name": "永嘉",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubing",
+    "firstYear": 145,
+    "lastYear": 145,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "benchu",
+    "name": "本初",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzuan",
+    "firstYear": 146,
+    "lastYear": 146,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianhe",
+    "name": "建和",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 147,
+    "lastYear": 149,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "heping-huan",
+    "name": "和平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 150,
+    "lastYear": 150,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanjia",
+    "name": "元嘉",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 151,
+    "lastYear": 152,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongxing",
+    "name": "永兴",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 153,
+    "lastYear": 154,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永興"
+    ]
+  },
+  {
+    "id": "yongshou",
+    "name": "永寿",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 155,
+    "lastYear": 158,
+    "note": "永寿四年（158年）六月改元延熹。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永壽"
+    ]
+  },
+  {
+    "id": "yanxi",
+    "name": "延熹",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 158,
+    "lastYear": 167,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongkang",
+    "name": "永康",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuzhi",
+    "firstYear": 167,
+    "lastYear": 167,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianning",
+    "name": "建宁",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhong",
+    "firstYear": 168,
+    "lastYear": 172,
+    "note": "建宁五年（172年）五月改元熹平。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建寧"
+    ]
+  },
+  {
+    "id": "xiping",
+    "name": "熹平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhong",
+    "firstYear": 172,
+    "lastYear": 178,
+    "note": "熹平七年（178年）三月改元光和。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guanghe",
+    "name": "光和",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhong",
+    "firstYear": 178,
+    "lastYear": 184,
+    "note": "光和七年（184年）十二月改元中平。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongping",
+    "name": "中平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuhong",
+    "firstYear": 184,
+    "lastYear": 189,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangxi",
+    "name": "光熹",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubian",
+    "firstYear": 189,
+    "lastYear": 189,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhaoning",
+    "name": "昭宁",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liubian",
+    "firstYear": 189,
+    "lastYear": 189,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "昭寧"
+    ]
+  },
+  {
+    "id": "yonghan",
+    "name": "永汉",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxie",
+    "firstYear": 189,
+    "lastYear": 189,
+    "note": "董卓废少帝立献帝，改元永汉；同年十二月诏除光熹、昭宁、永汉，复称中平六年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永漢"
+    ]
+  },
+  {
+    "id": "chuping",
+    "name": "初平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxie",
+    "firstYear": 190,
+    "lastYear": 193,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xingping",
+    "name": "兴平",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxie",
+    "firstYear": 194,
+    "lastYear": 195,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興平"
+    ]
+  },
+  {
+    "id": "jianan",
+    "name": "建安",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxie",
+    "firstYear": 196,
+    "lastYear": 220,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yankang",
+    "name": "延康",
+    "kind": "era",
+    "regimeId": "donghan",
+    "rulerId": "liuxie",
+    "firstYear": 220,
+    "lastYear": 220,
+    "note": "建安二十五年（220年）三月改元延康，同年十月曹丕代汉。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hongwu",
+    "name": "洪武",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyuanzhang",
+    "firstYear": 1368,
+    "lastYear": 1398,
+    "note": "明太祖朱元璋年号，明朝首个年号。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianwen",
+    "name": "建文",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyunwen",
+    "firstYear": 1399,
+    "lastYear": 1402,
+    "note": "靖难后官修史书曾革除建文年号，改称洪武三十二至三十五年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongle",
+    "name": "永乐",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhudi",
+    "firstYear": 1403,
+    "lastYear": 1424,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永樂"
+    ]
+  },
+  {
+    "id": "hongxi",
+    "name": "洪熙",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhugaochi",
+    "firstYear": 1425,
+    "lastYear": 1425,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xuande",
+    "name": "宣德",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuzhanji",
+    "firstYear": 1426,
+    "lastYear": 1435,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengtong",
+    "name": "正统",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuqizhen",
+    "firstYear": 1436,
+    "lastYear": 1449,
+    "note": "正统十四年（1449年）土木之变，英宗北狩。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "正統"
+    ]
+  },
+  {
+    "id": "jingtai",
+    "name": "景泰",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuqiyu",
+    "firstYear": 1450,
+    "lastYear": 1457,
+    "note": "景泰八年（1457年）正月英宗复位，改元天顺。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianshun",
+    "name": "天顺",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuqizhen",
+    "firstYear": 1457,
+    "lastYear": 1464,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天順"
+    ]
+  },
+  {
+    "id": "chenghua",
+    "name": "成化",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhujianshen",
+    "firstYear": 1465,
+    "lastYear": 1487,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hongzhi",
+    "name": "弘治",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyoutang",
+    "firstYear": 1488,
+    "lastYear": 1505,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengde",
+    "name": "正德",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuhouzhao",
+    "firstYear": 1506,
+    "lastYear": 1521,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiajing",
+    "name": "嘉靖",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuhoucong",
+    "firstYear": 1522,
+    "lastYear": 1566,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longqing",
+    "name": "隆庆",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuzhaiji",
+    "firstYear": 1567,
+    "lastYear": 1572,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "隆慶"
+    ]
+  },
+  {
+    "id": "wanli",
+    "name": "万历",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyijun",
+    "firstYear": 1573,
+    "lastYear": 1620,
+    "note": "万历四十八年（1620年）七月神宗崩，八月起为泰昌元年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "萬曆",
+      "万歴",
+      "萬歴"
+    ]
+  },
+  {
+    "id": "taichang",
+    "name": "泰昌",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuchangluo",
+    "firstYear": 1620,
+    "lastYear": 1620,
+    "note": "光宗在位仅一月，泰昌元年仅含1620年八月至十二月。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianqi",
+    "name": "天启",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyouxiao",
+    "firstYear": 1621,
+    "lastYear": 1627,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天啟"
+    ]
+  },
+  {
+    "id": "chongzhen",
+    "name": "崇祯",
+    "kind": "era",
+    "regimeId": "ming-main",
+    "rulerId": "zhuyoujian",
+    "firstYear": 1628,
+    "lastYear": 1644,
+    "note": "明思宗朱由检年号，天启七年八月即位，次年改元。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "崇禎",
+      "崇桢",
+      "崇楨"
+    ]
+  },
+  {
+    "id": "hongguang",
+    "name": "弘光",
+    "kind": "era",
+    "regimeId": "nanming",
+    "rulerId": "zhuyousong",
+    "firstYear": 1645,
+    "lastYear": 1645,
+    "note": "1644年五月福王即位于南京，次年改元弘光。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longwu",
+    "name": "隆武",
+    "kind": "era",
+    "regimeId": "nanming",
+    "rulerId": "zhuyujian",
+    "firstYear": 1645,
+    "lastYear": 1646,
+    "note": "1645年闰六月唐王即位于福州，改元隆武。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongli",
+    "name": "永历",
+    "kind": "era",
+    "regimeId": "nanming",
+    "rulerId": "zhuyoulang",
+    "firstYear": 1647,
+    "lastYear": 1662,
+    "note": "1662年永历帝被俘杀；台郑政权沿用永历纪年至1683年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永曆"
+    ]
+  },
+  {
+    "id": "tianming",
+    "name": "天命",
+    "kind": "era",
+    "regimeId": "houjin",
+    "rulerId": "nurhaci",
+    "firstYear": 1616,
+    "lastYear": 1626,
+    "note": "努尔哈赤建立后金，建元天命。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiancong",
+    "name": "天聪",
+    "kind": "era",
+    "regimeId": "houjin",
+    "rulerId": "huangtaiji",
+    "firstYear": 1627,
+    "lastYear": 1636,
+    "note": "天聪十年（1636年）四月皇太极称帝，改国号大清，改元崇德。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天聰"
+    ]
+  },
+  {
+    "id": "chongde",
+    "name": "崇德",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "huangtaiji",
+    "firstYear": 1636,
+    "lastYear": 1643,
+    "note": "天聪十年（1636年）四月改元崇德，改国号为大清。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shunzhi",
+    "name": "顺治",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "fulin",
+    "firstYear": 1644,
+    "lastYear": 1661,
+    "note": "1643年福临即位，仍用崇德年号，1644年入关后改元顺治。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "順治"
+    ]
+  },
+  {
+    "id": "kangxi",
+    "name": "康熙",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "xuanye",
+    "firstYear": 1662,
+    "lastYear": 1722,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongzheng",
+    "name": "雍正",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "yinzhen",
+    "firstYear": 1723,
+    "lastYear": 1735,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianlong",
+    "name": "乾隆",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "hongli",
+    "firstYear": 1736,
+    "lastYear": 1795,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiaqing",
+    "name": "嘉庆",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "yongyan",
+    "firstYear": 1796,
+    "lastYear": 1820,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "嘉慶"
+    ]
+  },
+  {
+    "id": "daoguang",
+    "name": "道光",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "minning",
+    "firstYear": 1821,
+    "lastYear": 1850,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianfeng",
+    "name": "咸丰",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "yizhu",
+    "firstYear": 1851,
+    "lastYear": 1861,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "咸豐"
+    ]
+  },
+  {
+    "id": "tongzhi",
+    "name": "同治",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "zaichun",
+    "firstYear": 1862,
+    "lastYear": 1874,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangxu",
+    "name": "光绪",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "zaitian",
+    "firstYear": 1875,
+    "lastYear": 1908,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "光緒"
+    ]
+  },
+  {
+    "id": "xuantong",
+    "name": "宣统",
+    "kind": "era",
+    "regimeId": "qing-main",
+    "rulerId": "puyi",
+    "firstYear": 1909,
+    "lastYear": 1911,
+    "note": "宣统三年（1911年）辛亥革命；1912年2月清帝退位。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "宣統"
+    ]
+  },
+  {
+    "id": "yongchang",
+    "name": "永昌",
+    "kind": "era",
+    "regimeId": "dashun",
+    "rulerId": "lizicheng",
+    "firstYear": 1644,
+    "lastYear": 1645,
+    "note": "1644年正月李自成于西安称帝，国号大顺，建元永昌。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daxi-dashun",
+    "name": "大顺",
+    "kind": "era",
+    "regimeId": "daxi",
+    "rulerId": "zhangxianzhong",
+    "firstYear": 1644,
+    "lastYear": 1646,
+    "note": "1644年张献忠在成都称帝，国号大西，年号大顺（与李自成国号大顺同名）。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大順"
+    ]
+  },
+  {
+    "id": "minguo",
+    "name": "民国",
+    "kind": "republic",
+    "regimeId": "roc",
+    "firstYear": 1912,
+    "lastYear": 1949,
+    "note": "1912年1月1日中华民国成立，采用民国纪年；1949年中华人民共和国成立后大陆停用。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "民國"
+    ]
+  },
+  {
+    "id": "huangchu",
+    "name": "黄初",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caopi",
+    "firstYear": 220,
+    "lastYear": 226,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "黃初"
+    ]
+  },
+  {
+    "id": "taihe-wei",
+    "name": "太和",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caorui",
+    "firstYear": 227,
+    "lastYear": 233,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qinglong",
+    "name": "青龙",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caorui",
+    "firstYear": 233,
+    "lastYear": 237,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "青龍"
+    ]
+  },
+  {
+    "id": "jingchu",
+    "name": "景初",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caorui",
+    "firstYear": 237,
+    "lastYear": 239,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengshi",
+    "name": "正始",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caofang",
+    "firstYear": 240,
+    "lastYear": 249,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiaping",
+    "name": "嘉平",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caofang",
+    "firstYear": 249,
+    "lastYear": 254,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengyuan",
+    "name": "正元",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caomao",
+    "firstYear": 254,
+    "lastYear": 256,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "ganlu-wei",
+    "name": "甘露",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caomao",
+    "firstYear": 256,
+    "lastYear": 260,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingyuan",
+    "name": "景元",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caohuan",
+    "firstYear": 260,
+    "lastYear": 264,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianxi",
+    "name": "咸熙",
+    "kind": "era",
+    "regimeId": "wei",
+    "rulerId": "caohuan",
+    "firstYear": 264,
+    "lastYear": 265,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhangwu",
+    "name": "章武",
+    "kind": "era",
+    "regimeId": "shuhan",
+    "rulerId": "liubei",
+    "firstYear": 221,
+    "lastYear": 223,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianxing",
+    "name": "建兴",
+    "kind": "era",
+    "regimeId": "shuhan",
+    "rulerId": "liushan",
+    "firstYear": 223,
+    "lastYear": 237,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建興"
+    ]
+  },
+  {
+    "id": "yanxi-shu",
+    "name": "延熙",
+    "kind": "era",
+    "regimeId": "shuhan",
+    "rulerId": "liushan",
+    "firstYear": 238,
+    "lastYear": 257,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingyao",
+    "name": "景耀",
+    "kind": "era",
+    "regimeId": "shuhan",
+    "rulerId": "liushan",
+    "firstYear": 258,
+    "lastYear": 263,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanxing",
+    "name": "炎兴",
+    "kind": "era",
+    "regimeId": "shuhan",
+    "rulerId": "liushan",
+    "firstYear": 263,
+    "lastYear": 263,
+    "note": "炎兴元年（263年）十一月刘禅降魏。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "炎興"
+    ]
+  },
+  {
+    "id": "huangwu",
+    "name": "黄武",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 222,
+    "lastYear": 229,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "黃武"
+    ]
+  },
+  {
+    "id": "huanglong-wu",
+    "name": "黄龙",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 229,
+    "lastYear": 231,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "黃龍"
+    ]
+  },
+  {
+    "id": "jiahe",
+    "name": "嘉禾",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 232,
+    "lastYear": 238,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chiwu",
+    "name": "赤乌",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 238,
+    "lastYear": 251,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "赤烏"
+    ]
+  },
+  {
+    "id": "taiyuan-wu",
+    "name": "太元",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 251,
+    "lastYear": 252,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shenfeng",
+    "name": "神凤",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunquan",
+    "firstYear": 252,
+    "lastYear": 252,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "神鳳"
+    ]
+  },
+  {
+    "id": "jianxing-wu",
+    "name": "建兴",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunliang",
+    "firstYear": 252,
+    "lastYear": 253,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建興"
+    ]
+  },
+  {
+    "id": "wufeng-wu",
+    "name": "五凤",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunliang",
+    "firstYear": 254,
+    "lastYear": 256,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "五鳳"
+    ]
+  },
+  {
+    "id": "taiping-wu",
+    "name": "太平",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunliang",
+    "firstYear": 256,
+    "lastYear": 258,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongan-wu",
+    "name": "永安",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunxiu",
+    "firstYear": 258,
+    "lastYear": 264,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanxing-wu",
+    "name": "元兴",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 264,
+    "lastYear": 265,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元興"
+    ]
+  },
+  {
+    "id": "ganlu-wu",
+    "name": "甘露",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 265,
+    "lastYear": 266,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoding",
+    "name": "宝鼎",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 266,
+    "lastYear": 269,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶鼎"
+    ]
+  },
+  {
+    "id": "jianheng",
+    "name": "建衡",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 269,
+    "lastYear": 271,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "fenghuang",
+    "name": "凤凰",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 272,
+    "lastYear": 274,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "鳳凰"
+    ]
+  },
+  {
+    "id": "tiance",
+    "name": "天册",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 275,
+    "lastYear": 276,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天冊"
+    ]
+  },
+  {
+    "id": "tianxi",
+    "name": "天玺",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 276,
+    "lastYear": 276,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天璽"
+    ]
+  },
+  {
+    "id": "tianji",
+    "name": "天纪",
+    "kind": "era",
+    "regimeId": "dongwu",
+    "rulerId": "sunhao",
+    "firstYear": 277,
+    "lastYear": 280,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天紀"
+    ]
+  },
+  {
+    "id": "taishi-jin",
+    "name": "泰始",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simayan",
+    "firstYear": 265,
+    "lastYear": 274,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianning",
+    "name": "咸宁",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simayan",
+    "firstYear": 275,
+    "lastYear": 280,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "咸寧"
+    ]
+  },
+  {
+    "id": "taikang",
+    "name": "太康",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simayan",
+    "firstYear": 280,
+    "lastYear": 289,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taixi",
+    "name": "太熙",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simayan",
+    "firstYear": 290,
+    "lastYear": 290,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongxi",
+    "name": "永熙",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 290,
+    "lastYear": 290,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongping-jin",
+    "name": "永平",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 291,
+    "lastYear": 291,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuankang-jin",
+    "name": "元康",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 291,
+    "lastYear": 299,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongkang-jin",
+    "name": "永康",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 300,
+    "lastYear": 301,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongning-jin",
+    "name": "永宁",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 301,
+    "lastYear": 302,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永寧"
+    ]
+  },
+  {
+    "id": "taian-jin",
+    "name": "太安",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 302,
+    "lastYear": 303,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongan-jin",
+    "name": "永安",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 304,
+    "lastYear": 304,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianwu-jin",
+    "name": "建武",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 304,
+    "lastYear": 304,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongxing-jin",
+    "name": "永兴",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 304,
+    "lastYear": 306,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永興"
+    ]
+  },
+  {
+    "id": "guangxi-jin",
+    "name": "光熙",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simazhong",
+    "firstYear": 306,
+    "lastYear": 306,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongjia-jin",
+    "name": "永嘉",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simachi",
+    "firstYear": 307,
+    "lastYear": 313,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianxing-jin",
+    "name": "建兴",
+    "kind": "era",
+    "regimeId": "xijin",
+    "rulerId": "simaye",
+    "firstYear": 313,
+    "lastYear": 316,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建興"
+    ]
+  },
+  {
+    "id": "jianwu-yuan",
+    "name": "建武",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simarui",
+    "firstYear": 317,
+    "lastYear": 318,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taixing",
+    "name": "太兴",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simarui",
+    "firstYear": 318,
+    "lastYear": 321,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太興"
+    ]
+  },
+  {
+    "id": "yongchang-jin",
+    "name": "永昌",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simarui",
+    "firstYear": 322,
+    "lastYear": 322,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taining",
+    "name": "太宁",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simashao",
+    "firstYear": 323,
+    "lastYear": 326,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太寧"
+    ]
+  },
+  {
+    "id": "xianhe",
+    "name": "咸和",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayan-cheng",
+    "firstYear": 326,
+    "lastYear": 334,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiankang",
+    "name": "咸康",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayan-cheng",
+    "firstYear": 335,
+    "lastYear": 342,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyuan-jin",
+    "name": "建元",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayue",
+    "firstYear": 343,
+    "lastYear": 344,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yonghe-jin",
+    "name": "永和",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadan",
+    "firstYear": 345,
+    "lastYear": 356,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengping",
+    "name": "升平",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadan",
+    "firstYear": 357,
+    "lastYear": 361,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "昇平"
+    ]
+  },
+  {
+    "id": "longhe",
+    "name": "隆和",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simapi",
+    "firstYear": 362,
+    "lastYear": 363,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xingning",
+    "name": "兴宁",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simapi",
+    "firstYear": 363,
+    "lastYear": 365,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興寧"
+    ]
+  },
+  {
+    "id": "taihe-jin",
+    "name": "太和",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayi",
+    "firstYear": 366,
+    "lastYear": 371,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianan",
+    "name": "咸安",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayu",
+    "firstYear": 371,
+    "lastYear": 372,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "ningkang",
+    "name": "宁康",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayao",
+    "firstYear": 373,
+    "lastYear": 375,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寧康"
+    ]
+  },
+  {
+    "id": "taiyuan-jin",
+    "name": "太元",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simayao",
+    "firstYear": 376,
+    "lastYear": 396,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longan",
+    "name": "隆安",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadezong",
+    "firstYear": 397,
+    "lastYear": 401,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanxing-jin",
+    "name": "元兴",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadezong",
+    "firstYear": 402,
+    "lastYear": 404,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元興"
+    ]
+  },
+  {
+    "id": "yixi",
+    "name": "义熙",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadezong",
+    "firstYear": 405,
+    "lastYear": 418,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "義熙"
+    ]
+  },
+  {
+    "id": "yuanxi-jin",
+    "name": "元熙",
+    "kind": "era",
+    "regimeId": "dongjin",
+    "rulerId": "simadewen",
+    "firstYear": 419,
+    "lastYear": 420,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianxing-chenghan",
+    "name": "建兴",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lixiong",
+    "firstYear": 304,
+    "lastYear": 306,
+    "note": "李雄称成都王后沿用晋建兴年号，至306年改元晏平。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建興"
+    ]
+  },
+  {
+    "id": "yanping-chenghan",
+    "name": "晏平",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lixiong",
+    "firstYear": 306,
+    "lastYear": 310,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuheng-cn",
+    "name": "玉衡",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lixiong",
+    "firstYear": 311,
+    "lastYear": 334,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuheng-heng",
+    "name": "玉恒",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "liqi",
+    "firstYear": 335,
+    "lastYear": 338,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "玉恆"
+    ]
+  },
+  {
+    "id": "hanxing",
+    "name": "汉兴",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lishou",
+    "firstYear": 338,
+    "lastYear": 343,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢興"
+    ]
+  },
+  {
+    "id": "taihe-chenghan",
+    "name": "太和",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lishi-chenghan",
+    "firstYear": 344,
+    "lastYear": 346,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianing",
+    "name": "嘉宁",
+    "kind": "era",
+    "regimeId": "chenghan",
+    "rulerId": "lishi-chenghan",
+    "firstYear": 346,
+    "lastYear": 347,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "嘉寧"
+    ]
+  },
+  {
+    "id": "yuanxi-han",
+    "name": "元熙",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liuyuan",
+    "firstYear": 304,
+    "lastYear": 308,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongfeng",
+    "name": "永凤",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liuyuan",
+    "firstYear": 308,
+    "lastYear": 309,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永鳳"
+    ]
+  },
+  {
+    "id": "herui",
+    "name": "河瑞",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liuyuan",
+    "firstYear": 309,
+    "lastYear": 310,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangxing",
+    "name": "光兴",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liucong",
+    "firstYear": 310,
+    "lastYear": 311,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "光興"
+    ]
+  },
+  {
+    "id": "jiaping-han",
+    "name": "嘉平",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liucong",
+    "firstYear": 311,
+    "lastYear": 315,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyuan-han",
+    "name": "建元",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liucong",
+    "firstYear": 315,
+    "lastYear": 316,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "linjia-han",
+    "name": "麟嘉",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liucong",
+    "firstYear": 316,
+    "lastYear": 318,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hanchang",
+    "name": "汉昌",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liucan",
+    "firstYear": 318,
+    "lastYear": 318,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "漢昌"
+    ]
+  },
+  {
+    "id": "guangchu",
+    "name": "光初",
+    "kind": "era",
+    "regimeId": "qianzhao",
+    "rulerId": "liuyao",
+    "firstYear": 318,
+    "lastYear": 329,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiyuan-liang",
+    "name": "太元",
+    "kind": "era",
+    "regimeId": "qianliang",
+    "rulerId": "zhangjun",
+    "firstYear": 324,
+    "lastYear": 346,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongle-liang",
+    "name": "永乐",
+    "kind": "era",
+    "regimeId": "qianliang",
+    "rulerId": "zhangzhonghua",
+    "firstYear": 346,
+    "lastYear": 353,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永樂"
+    ]
+  },
+  {
+    "id": "heping-liang",
+    "name": "和平",
+    "kind": "era",
+    "regimeId": "qianliang",
+    "rulerId": "zhangzuo",
+    "firstYear": 354,
+    "lastYear": 355,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taishi-liang",
+    "name": "太始",
+    "kind": "era",
+    "regimeId": "qianliang",
+    "rulerId": "zhangxuanjing",
+    "firstYear": 355,
+    "lastYear": 363,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiqing-liang",
+    "name": "太清",
+    "kind": "era",
+    "regimeId": "qianliang",
+    "rulerId": "zhangtianxi",
+    "firstYear": 363,
+    "lastYear": 376,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taihe-houzhao",
+    "name": "太和",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shile",
+    "firstYear": 328,
+    "lastYear": 330,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianping-houzhao",
+    "name": "建平",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shile",
+    "firstYear": 330,
+    "lastYear": 333,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanxi-zhao",
+    "name": "延熙",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shihong",
+    "firstYear": 334,
+    "lastYear": 334,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianwu-zhao",
+    "name": "建武",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shihu",
+    "firstYear": 335,
+    "lastYear": 348,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taining-zhao",
+    "name": "太宁",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shihu",
+    "firstYear": 349,
+    "lastYear": 349,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太寧"
+    ]
+  },
+  {
+    "id": "qinglong-zhao",
+    "name": "青龙",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shijian",
+    "firstYear": 350,
+    "lastYear": 351,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "青龍"
+    ]
+  },
+  {
+    "id": "yongning-zhao",
+    "name": "永宁",
+    "kind": "era",
+    "regimeId": "houzhao",
+    "rulerId": "shizhi",
+    "firstYear": 351,
+    "lastYear": 352,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永寧"
+    ]
+  },
+  {
+    "id": "yuanxi-qianyan",
+    "name": "元玺",
+    "kind": "era",
+    "regimeId": "qianyan",
+    "rulerId": "murongjun",
+    "firstYear": 352,
+    "lastYear": 357,
+    "note": "352年慕容儁称帝於蓟，改元元玺。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元璽"
+    ]
+  },
+  {
+    "id": "guangshou",
+    "name": "光寿",
+    "kind": "era",
+    "regimeId": "qianyan",
+    "rulerId": "murongjun",
+    "firstYear": 357,
+    "lastYear": 360,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "光壽"
+    ]
+  },
+  {
+    "id": "jianxi",
+    "name": "建熙",
+    "kind": "era",
+    "regimeId": "qianyan",
+    "rulerId": "murongwei",
+    "firstYear": 360,
+    "lastYear": 370,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangshi",
+    "name": "皇始",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fujian-qianqin",
+    "firstYear": 351,
+    "lastYear": 355,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shouguang",
+    "name": "寿光",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fusheng",
+    "firstYear": 355,
+    "lastYear": 357,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "壽光"
+    ]
+  },
+  {
+    "id": "yongxing-qianqin",
+    "name": "永兴",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fujian",
+    "firstYear": 357,
+    "lastYear": 359,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永興"
+    ]
+  },
+  {
+    "id": "ganlu-qianqin",
+    "name": "甘露",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fujian",
+    "firstYear": 359,
+    "lastYear": 364,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyuan-qianqin",
+    "name": "建元",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fujian",
+    "firstYear": 365,
+    "lastYear": 385,
+    "note": "苻坚建元年间统一北方，淝水之战（383年）后崩溃。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taian-qianqin",
+    "name": "太安",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fupi",
+    "firstYear": 385,
+    "lastYear": 386,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taichu-qianqin",
+    "name": "太初",
+    "kind": "era",
+    "regimeId": "qianqin",
+    "rulerId": "fudeng",
+    "firstYear": 386,
+    "lastYear": 394,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baique",
+    "name": "白雀",
+    "kind": "era",
+    "regimeId": "houqin",
+    "rulerId": "yaochang",
+    "firstYear": 384,
+    "lastYear": 386,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianchu-qin",
+    "name": "建初",
+    "kind": "era",
+    "regimeId": "houqin",
+    "rulerId": "yaochang",
+    "firstYear": 386,
+    "lastYear": 394,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangchu-qin",
+    "name": "皇初",
+    "kind": "era",
+    "regimeId": "houqin",
+    "rulerId": "yaoxing",
+    "firstYear": 394,
+    "lastYear": 399,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hongshi",
+    "name": "弘始",
+    "kind": "era",
+    "regimeId": "houqin",
+    "rulerId": "yaoxing",
+    "firstYear": 399,
+    "lastYear": 416,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yonghe-qin",
+    "name": "永和",
+    "kind": "era",
+    "regimeId": "houqin",
+    "rulerId": "yaohong",
+    "firstYear": 416,
+    "lastYear": 417,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanyuan",
+    "name": "燕元",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongchui",
+    "firstYear": 384,
+    "lastYear": 386,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianxing-houyan",
+    "name": "建兴",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongchui",
+    "firstYear": 386,
+    "lastYear": 396,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建興"
+    ]
+  },
+  {
+    "id": "yongkang-houyan",
+    "name": "永康",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongbao",
+    "firstYear": 396,
+    "lastYear": 398,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianping-houyan",
+    "name": "建平",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongsheng",
+    "firstYear": 398,
+    "lastYear": 399,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "changle",
+    "name": "长乐",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongsheng",
+    "firstYear": 399,
+    "lastYear": 401,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "長樂"
+    ]
+  },
+  {
+    "id": "guangshi",
+    "name": "光始",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongxi",
+    "firstYear": 401,
+    "lastYear": 406,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianshi-houyan",
+    "name": "建始",
+    "kind": "era",
+    "regimeId": "houyan",
+    "rulerId": "murongxi",
+    "firstYear": 407,
+    "lastYear": 407,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyi",
+    "name": "建义",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifuguoren",
+    "firstYear": 385,
+    "lastYear": 388,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建義"
+    ]
+  },
+  {
+    "id": "taichu-xiqin",
+    "name": "太初",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifuqianggui",
+    "firstYear": 388,
+    "lastYear": 400,
+    "note": "400年西秦为后秦所灭，409年乞伏乾归复国改元更始，中间纪年空缺。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "gengshi-xiqin",
+    "name": "更始",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifuqianggui",
+    "firstYear": 409,
+    "lastYear": 412,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongkang-xiqin",
+    "name": "永康",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifuchipan",
+    "firstYear": 412,
+    "lastYear": 419,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianhong",
+    "name": "建弘",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifuchipan",
+    "firstYear": 420,
+    "lastYear": 428,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yonghong",
+    "name": "永弘",
+    "kind": "era",
+    "regimeId": "xiqin",
+    "rulerId": "qifumomo",
+    "firstYear": 428,
+    "lastYear": 431,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taian-liang",
+    "name": "太安",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvguang",
+    "firstYear": 386,
+    "lastYear": 389,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "linjia-liang",
+    "name": "麟嘉",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvguang",
+    "firstYear": 389,
+    "lastYear": 396,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longfei",
+    "name": "龙飞",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvguang",
+    "firstYear": 396,
+    "lastYear": 399,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍飛"
+    ]
+  },
+  {
+    "id": "chengkang",
+    "name": "承康",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvguang",
+    "firstYear": 399,
+    "lastYear": 399,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianning-liang",
+    "name": "咸宁",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvzuan",
+    "firstYear": 399,
+    "lastYear": 401,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "咸寧"
+    ]
+  },
+  {
+    "id": "shending",
+    "name": "神鼎",
+    "kind": "era",
+    "regimeId": "houliang",
+    "rulerId": "lvlong",
+    "firstYear": 401,
+    "lastYear": 403,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taichu-nanliang",
+    "name": "太初",
+    "kind": "era",
+    "regimeId": "nanliang",
+    "rulerId": "tufawugu",
+    "firstYear": 397,
+    "lastYear": 399,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianhe-nanliang",
+    "name": "建和",
+    "kind": "era",
+    "regimeId": "nanliang",
+    "rulerId": "tufalilugu",
+    "firstYear": 400,
+    "lastYear": 402,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hongchang",
+    "name": "弘昌",
+    "kind": "era",
+    "regimeId": "nanliang",
+    "rulerId": "tufarutan",
+    "firstYear": 402,
+    "lastYear": 404,
+    "note": "弘昌四年（405年）去年号，408年复称王改元嘉平（见嘉平条）。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiaping-nanliang",
+    "name": "嘉平",
+    "kind": "era",
+    "regimeId": "nanliang",
+    "rulerId": "tufarutan",
+    "firstYear": 408,
+    "lastYear": 414,
+    "note": "弘昌四年（405年）去年号，408年复称王改元嘉平。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shenxi",
+    "name": "神玺",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "duanye",
+    "firstYear": 397,
+    "lastYear": 399,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "神璽"
+    ]
+  },
+  {
+    "id": "tianxi-beiliang",
+    "name": "天玺",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "duanye",
+    "firstYear": 399,
+    "lastYear": 401,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天璽"
+    ]
+  },
+  {
+    "id": "yongan-liang",
+    "name": "永安",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "jujumengxun",
+    "firstYear": 401,
+    "lastYear": 412,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xuanshi",
+    "name": "玄始",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "jujumengxun",
+    "firstYear": 412,
+    "lastYear": 428,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chengxuan",
+    "name": "承玄",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "jujumengxun",
+    "firstYear": 428,
+    "lastYear": 431,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yihe",
+    "name": "义和",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "jujumengxun",
+    "firstYear": 431,
+    "lastYear": 433,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "義和"
+    ]
+  },
+  {
+    "id": "chenghe",
+    "name": "承和",
+    "kind": "era",
+    "regimeId": "beiliang",
+    "rulerId": "jujumujian",
+    "firstYear": 433,
+    "lastYear": 439,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianping-nanyan",
+    "name": "建平",
+    "kind": "era",
+    "regimeId": "nanyan",
+    "rulerId": "murongde",
+    "firstYear": 400,
+    "lastYear": 405,
+    "note": "400年慕容德称帝，改元建平。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taishang",
+    "name": "太上",
+    "kind": "era",
+    "regimeId": "nanyan",
+    "rulerId": "murongchao",
+    "firstYear": 405,
+    "lastYear": 410,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "gengzi",
+    "name": "庚子",
+    "kind": "era",
+    "regimeId": "xiliang",
+    "rulerId": "lihao",
+    "firstYear": 400,
+    "lastYear": 404,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianchu-xiliang",
+    "name": "建初",
+    "kind": "era",
+    "regimeId": "xiliang",
+    "rulerId": "lihao",
+    "firstYear": 405,
+    "lastYear": 417,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiaxing",
+    "name": "嘉兴",
+    "kind": "era",
+    "regimeId": "xiliang",
+    "rulerId": "lixin",
+    "firstYear": 417,
+    "lastYear": 420,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "嘉興"
+    ]
+  },
+  {
+    "id": "yongjian-xiliang",
+    "name": "永建",
+    "kind": "era",
+    "regimeId": "xiliang",
+    "rulerId": "lixun",
+    "firstYear": 420,
+    "lastYear": 421,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengshi-beiyan",
+    "name": "正始",
+    "kind": "era",
+    "regimeId": "beiyan",
+    "rulerId": "gaoyun",
+    "firstYear": 407,
+    "lastYear": 409,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiping-yan",
+    "name": "太平",
+    "kind": "era",
+    "regimeId": "beiyan",
+    "rulerId": "fengba",
+    "firstYear": 409,
+    "lastYear": 430,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taixing-beiyan",
+    "name": "太兴",
+    "kind": "era",
+    "regimeId": "beiyan",
+    "rulerId": "fenghong",
+    "firstYear": 431,
+    "lastYear": 436,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太興"
+    ]
+  },
+  {
+    "id": "longsheng",
+    "name": "龙升",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianbobo",
+    "firstYear": 407,
+    "lastYear": 413,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍升"
+    ]
+  },
+  {
+    "id": "fengxiang",
+    "name": "凤翔",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianbobo",
+    "firstYear": 413,
+    "lastYear": 418,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "鳳翔"
+    ]
+  },
+  {
+    "id": "changwu",
+    "name": "昌武",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianbobo",
+    "firstYear": 418,
+    "lastYear": 419,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenxing",
+    "name": "真兴",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianbobo",
+    "firstYear": 419,
+    "lastYear": 425,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "真興"
+    ]
+  },
+  {
+    "id": "chengguang",
+    "name": "承光",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianchang",
+    "firstYear": 425,
+    "lastYear": 428,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengguang",
+    "name": "胜光",
+    "kind": "era",
+    "regimeId": "xia",
+    "rulerId": "helianding",
+    "firstYear": 428,
+    "lastYear": 431,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "勝光"
+    ]
+  },
+  {
+    "id": "yongchu-song",
+    "name": "永初",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyu",
+    "firstYear": 420,
+    "lastYear": 422,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingping",
+    "name": "景平",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyifu",
+    "firstYear": 423,
+    "lastYear": 424,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanjia-song",
+    "name": "元嘉",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyilong",
+    "firstYear": 424,
+    "lastYear": 453,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiaojian",
+    "name": "孝建",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liujun",
+    "firstYear": 454,
+    "lastYear": 456,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daming",
+    "name": "大明",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liujun",
+    "firstYear": 457,
+    "lastYear": 464,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongguang-song",
+    "name": "永光",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuziye",
+    "firstYear": 465,
+    "lastYear": 465,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jinghe",
+    "name": "景和",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuziye",
+    "firstYear": 465,
+    "lastYear": 465,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taishi-song",
+    "name": "泰始",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyu-ming",
+    "firstYear": 465,
+    "lastYear": 471,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiyu",
+    "name": "泰豫",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyu-ming",
+    "firstYear": 472,
+    "lastYear": 472,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanhui",
+    "name": "元徽",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuyu-hou",
+    "firstYear": 473,
+    "lastYear": 477,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengming",
+    "name": "升明",
+    "kind": "era",
+    "regimeId": "liusong",
+    "rulerId": "liuzhun",
+    "firstYear": 477,
+    "lastYear": 479,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyuan-qi",
+    "name": "建元",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaodaocheng",
+    "firstYear": 479,
+    "lastYear": 482,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongming",
+    "name": "永明",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaoze",
+    "firstYear": 483,
+    "lastYear": 493,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longchang",
+    "name": "隆昌",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaozhaoye",
+    "firstYear": 494,
+    "lastYear": 494,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanxing-qi",
+    "name": "延兴",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaozhaowen",
+    "firstYear": 494,
+    "lastYear": 494,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "延興"
+    ]
+  },
+  {
+    "id": "jianwu-qi",
+    "name": "建武",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaoluan",
+    "firstYear": 494,
+    "lastYear": 498,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongtai-nanqi",
+    "name": "永泰",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaoluan",
+    "firstYear": 498,
+    "lastYear": 498,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongyuan-nanqi",
+    "name": "永元",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaobaojuan",
+    "firstYear": 499,
+    "lastYear": 501,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongxing-qi",
+    "name": "中兴",
+    "kind": "era",
+    "regimeId": "nanqi",
+    "rulerId": "xiaobaorong",
+    "firstYear": 501,
+    "lastYear": 502,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "中興"
+    ]
+  },
+  {
+    "id": "tianjian",
+    "name": "天监",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 502,
+    "lastYear": 519,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天監"
+    ]
+  },
+  {
+    "id": "putong",
+    "name": "普通",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 520,
+    "lastYear": 527,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "datong-tong",
+    "name": "大通",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 527,
+    "lastYear": 529,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongdatong-tong",
+    "name": "中大通",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 529,
+    "lastYear": 534,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "datong-liang",
+    "name": "大同",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 535,
+    "lastYear": 546,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongdatong-liang",
+    "name": "中大同",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 546,
+    "lastYear": 547,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiqing",
+    "name": "太清",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyan",
+    "firstYear": 547,
+    "lastYear": 549,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dabao",
+    "name": "大宝",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaogang",
+    "firstYear": 550,
+    "lastYear": 551,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大寶"
+    ]
+  },
+  {
+    "id": "tianzheng",
+    "name": "天正",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaodong",
+    "firstYear": 551,
+    "lastYear": 551,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chengsheng",
+    "name": "承圣",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaoyi",
+    "firstYear": 552,
+    "lastYear": 555,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "承聖"
+    ]
+  },
+  {
+    "id": "shaotai",
+    "name": "绍泰",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaofangzhi",
+    "firstYear": 555,
+    "lastYear": 556,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "紹泰"
+    ]
+  },
+  {
+    "id": "taiping-liang",
+    "name": "太平",
+    "kind": "era",
+    "regimeId": "nanliang-nc",
+    "rulerId": "xiaofangzhi",
+    "firstYear": 556,
+    "lastYear": 557,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongding",
+    "name": "永定",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenbaxian",
+    "firstYear": 557,
+    "lastYear": 559,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianjia",
+    "name": "天嘉",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenqian",
+    "firstYear": 560,
+    "lastYear": 566,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiankang",
+    "name": "天康",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenqian",
+    "firstYear": 566,
+    "lastYear": 566,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangda",
+    "name": "光大",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenbozong",
+    "firstYear": 567,
+    "lastYear": 568,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taijian",
+    "name": "太建",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenxu",
+    "firstYear": 569,
+    "lastYear": 582,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhide-chen",
+    "name": "至德",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenshubao",
+    "firstYear": 583,
+    "lastYear": 586,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenming",
+    "name": "祯明",
+    "kind": "era",
+    "regimeId": "nanchen",
+    "rulerId": "chenshubao",
+    "firstYear": 587,
+    "lastYear": 589,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "禎明"
+    ]
+  },
+  {
+    "id": "dengguo",
+    "name": "登国",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobagui",
+    "firstYear": 386,
+    "lastYear": 396,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "登國"
+    ]
+  },
+  {
+    "id": "huangshi-wei",
+    "name": "皇始",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobagui",
+    "firstYear": 396,
+    "lastYear": 398,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianxing-wei",
+    "name": "天兴",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobagui",
+    "firstYear": 398,
+    "lastYear": 404,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天興"
+    ]
+  },
+  {
+    "id": "tianci",
+    "name": "天赐",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobagui",
+    "firstYear": 404,
+    "lastYear": 409,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天賜"
+    ]
+  },
+  {
+    "id": "yongxing-wei",
+    "name": "永兴",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobasi",
+    "firstYear": 409,
+    "lastYear": 413,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永興"
+    ]
+  },
+  {
+    "id": "shenrui",
+    "name": "神瑞",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobasi",
+    "firstYear": 414,
+    "lastYear": 416,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taichang-wei",
+    "name": "泰常",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobasi",
+    "firstYear": 416,
+    "lastYear": 423,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shiguang",
+    "name": "始光",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 424,
+    "lastYear": 428,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shenjia",
+    "name": "神麚",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 428,
+    "lastYear": 431,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanhe-wei",
+    "name": "延和",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 432,
+    "lastYear": 434,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiyan",
+    "name": "太延",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 435,
+    "lastYear": 440,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taipingzhenjun",
+    "name": "太平真君",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 440,
+    "lastYear": 451,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengping",
+    "name": "正平",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobatao",
+    "firstYear": 451,
+    "lastYear": 452,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chengping",
+    "name": "承平",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobayu",
+    "firstYear": 452,
+    "lastYear": 452,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xingan",
+    "name": "兴安",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobajun",
+    "firstYear": 452,
+    "lastYear": 454,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興安"
+    ]
+  },
+  {
+    "id": "xingguang",
+    "name": "兴光",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobajun",
+    "firstYear": 454,
+    "lastYear": 455,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興光"
+    ]
+  },
+  {
+    "id": "taian-wei",
+    "name": "太安",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobajun",
+    "firstYear": 455,
+    "lastYear": 459,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "heping-wei",
+    "name": "和平",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobajun",
+    "firstYear": 460,
+    "lastYear": 465,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianan",
+    "name": "天安",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobahong",
+    "firstYear": 466,
+    "lastYear": 467,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangxing",
+    "name": "皇兴",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "tuobahong",
+    "firstYear": 467,
+    "lastYear": 471,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "皇興"
+    ]
+  },
+  {
+    "id": "yanxing-wei",
+    "name": "延兴",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanhong",
+    "firstYear": 471,
+    "lastYear": 476,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "延興"
+    ]
+  },
+  {
+    "id": "chengming",
+    "name": "承明",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanhong",
+    "firstYear": 476,
+    "lastYear": 476,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taihe-beiwei",
+    "name": "太和",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanhong",
+    "firstYear": 477,
+    "lastYear": 499,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingming",
+    "name": "景明",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanke",
+    "firstYear": 500,
+    "lastYear": 503,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengshi-wei",
+    "name": "正始",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanke",
+    "firstYear": 504,
+    "lastYear": 508,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongping-wei",
+    "name": "永平",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanke",
+    "firstYear": 508,
+    "lastYear": 512,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yanchang",
+    "name": "延昌",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanke",
+    "firstYear": 512,
+    "lastYear": 515,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiping-wei",
+    "name": "熙平",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxu",
+    "firstYear": 516,
+    "lastYear": 518,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengui",
+    "name": "神龟",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxu",
+    "firstYear": 518,
+    "lastYear": 520,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "神龜"
+    ]
+  },
+  {
+    "id": "zhengguang",
+    "name": "正光",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxu",
+    "firstYear": 520,
+    "lastYear": 525,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiaochang",
+    "name": "孝昌",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxu",
+    "firstYear": 525,
+    "lastYear": 528,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "wutai",
+    "name": "武泰",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxu",
+    "firstYear": 528,
+    "lastYear": 528,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyi-wei",
+    "name": "建义",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanziyou",
+    "firstYear": 528,
+    "lastYear": 528,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建義"
+    ]
+  },
+  {
+    "id": "yongan-wei",
+    "name": "永安",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanziyou",
+    "firstYear": 528,
+    "lastYear": 530,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianming",
+    "name": "建明",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanye",
+    "firstYear": 530,
+    "lastYear": 531,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "putai",
+    "name": "普泰",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuangong",
+    "firstYear": 531,
+    "lastYear": 532,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taichang-xiaowu",
+    "name": "太昌",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxiu",
+    "firstYear": 532,
+    "lastYear": 532,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongxing-wei-xiaowu",
+    "name": "永兴",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxiu",
+    "firstYear": 532,
+    "lastYear": 532,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永興"
+    ]
+  },
+  {
+    "id": "yongxi-wei",
+    "name": "永熙",
+    "kind": "era",
+    "regimeId": "beiwei",
+    "rulerId": "yuanxiu",
+    "firstYear": 532,
+    "lastYear": 534,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongxing-wei",
+    "name": "中兴",
+    "kind": "era",
+    "regimeId": "beiwei-lang",
+    "rulerId": "yuanlang",
+    "firstYear": 531,
+    "lastYear": 532,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "中興"
+    ]
+  },
+  {
+    "id": "tianping",
+    "name": "天平",
+    "kind": "era",
+    "regimeId": "dongwei",
+    "rulerId": "yuanshanjian",
+    "firstYear": 534,
+    "lastYear": 537,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanxiang",
+    "name": "元象",
+    "kind": "era",
+    "regimeId": "dongwei",
+    "rulerId": "yuanshanjian",
+    "firstYear": 538,
+    "lastYear": 539,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xinghe",
+    "name": "兴和",
+    "kind": "era",
+    "regimeId": "dongwei",
+    "rulerId": "yuanshanjian",
+    "firstYear": 539,
+    "lastYear": 542,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興和"
+    ]
+  },
+  {
+    "id": "wuding",
+    "name": "武定",
+    "kind": "era",
+    "regimeId": "dongwei",
+    "rulerId": "yuanshanjian",
+    "firstYear": 543,
+    "lastYear": 550,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "datong-xiwei",
+    "name": "大统",
+    "kind": "era",
+    "regimeId": "xiwei",
+    "rulerId": "yuanbaoju",
+    "firstYear": 535,
+    "lastYear": 551,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大統"
+    ]
+  },
+  {
+    "id": "xiwei-fei",
+    "name": "西魏废帝",
+    "kind": "ruler",
+    "regimeId": "xiwei",
+    "rulerId": "yuanqin",
+    "firstYear": 551,
+    "lastYear": 553,
+    "countBaseYear": 551,
+    "note": "废帝、恭帝年间不复改元，史表以废帝、恭帝纪年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "西魏廢帝"
+    ]
+  },
+  {
+    "id": "xiwei-gong",
+    "name": "西魏恭帝",
+    "kind": "ruler",
+    "regimeId": "xiwei",
+    "rulerId": "tuobakuo",
+    "firstYear": 554,
+    "lastYear": 556,
+    "countBaseYear": 554,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianbao-beiqi",
+    "name": "天保",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaoyang",
+    "firstYear": 550,
+    "lastYear": 559,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianming",
+    "name": "乾明",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaoyin",
+    "firstYear": 560,
+    "lastYear": 560,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangjian-beiqi",
+    "name": "皇建",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaoyan",
+    "firstYear": 560,
+    "lastYear": 561,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taining-beiqi",
+    "name": "太宁",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaozhan",
+    "firstYear": 561,
+    "lastYear": 562,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太寧"
+    ]
+  },
+  {
+    "id": "heqing",
+    "name": "河清",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaozhan",
+    "firstYear": 562,
+    "lastYear": 565,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiantong",
+    "name": "天统",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaowei",
+    "firstYear": 565,
+    "lastYear": 569,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天統"
+    ]
+  },
+  {
+    "id": "wuping",
+    "name": "武平",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaowei",
+    "firstYear": 570,
+    "lastYear": 576,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longhua",
+    "name": "隆化",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaowei",
+    "firstYear": 576,
+    "lastYear": 576,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dechang",
+    "name": "德昌",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaoheng",
+    "firstYear": 576,
+    "lastYear": 576,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chengguang-beiqi",
+    "name": "承光",
+    "kind": "era",
+    "regimeId": "beiqi",
+    "rulerId": "gaoheng",
+    "firstYear": 577,
+    "lastYear": 577,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "beizhou-xiaomin",
+    "name": "北周孝闵帝",
+    "kind": "ruler",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenjue",
+    "firstYear": 557,
+    "lastYear": 557,
+    "countBaseYear": 557,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "北周孝閔帝"
+    ]
+  },
+  {
+    "id": "beizhou-ming",
+    "name": "北周明帝",
+    "kind": "ruler",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyu",
+    "firstYear": 557,
+    "lastYear": 558,
+    "countBaseYear": 557,
+    "note": "明帝初即位未改元，559年始改元武成。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "wucheng-zhou",
+    "name": "武成",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyu",
+    "firstYear": 559,
+    "lastYear": 560,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoding-zhou",
+    "name": "保定",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyong",
+    "firstYear": 561,
+    "lastYear": 565,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianhe",
+    "name": "天和",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyong",
+    "firstYear": 566,
+    "lastYear": 572,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiande",
+    "name": "建德",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyong",
+    "firstYear": 572,
+    "lastYear": 578,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xuanzheng",
+    "name": "宣政",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyong",
+    "firstYear": 578,
+    "lastYear": 578,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dacheng",
+    "name": "大成",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenyun",
+    "firstYear": 579,
+    "lastYear": 579,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daxiang",
+    "name": "大象",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenchan",
+    "firstYear": 579,
+    "lastYear": 580,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dading-zhou",
+    "name": "大定",
+    "kind": "era",
+    "regimeId": "beizhou",
+    "rulerId": "yuwenchan",
+    "firstYear": 581,
+    "lastYear": 581,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaihuang",
+    "name": "开皇",
+    "kind": "era",
+    "regimeId": "sui",
+    "rulerId": "yangjian",
+    "firstYear": 581,
+    "lastYear": 600,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開皇"
+    ]
+  },
+  {
+    "id": "renshou",
+    "name": "仁寿",
+    "kind": "era",
+    "regimeId": "sui",
+    "rulerId": "yangjian",
+    "firstYear": 601,
+    "lastYear": 604,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "仁壽"
+    ]
+  },
+  {
+    "id": "daye",
+    "name": "大业",
+    "kind": "era",
+    "regimeId": "sui",
+    "rulerId": "yangguang",
+    "firstYear": 605,
+    "lastYear": 618,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大業"
+    ]
+  },
+  {
+    "id": "yining",
+    "name": "义宁",
+    "kind": "era",
+    "regimeId": "sui-gong",
+    "rulerId": "yangyou",
+    "firstYear": 617,
+    "lastYear": 618,
+    "note": "617年李渊立杨侑为帝，改元义宁，与炀帝大业纪年并行。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "義寧"
+    ]
+  },
+  {
+    "id": "wude",
+    "name": "武德",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyuan",
+    "firstYear": 618,
+    "lastYear": 626,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenguan",
+    "name": "贞观",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lishimin",
+    "firstYear": 627,
+    "lastYear": 649,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞觀"
+    ]
+  },
+  {
+    "id": "yonghui",
+    "name": "永徽",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 650,
+    "lastYear": 655,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianqing",
+    "name": "显庆",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 656,
+    "lastYear": 661,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "顯慶"
+    ]
+  },
+  {
+    "id": "longshuo",
+    "name": "龙朔",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 661,
+    "lastYear": 663,
+    "note": "显庆六年（661年）三月改元龙朔。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍朔"
+    ]
+  },
+  {
+    "id": "linde",
+    "name": "麟德",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 664,
+    "lastYear": 665,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianfeng",
+    "name": "乾封",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 666,
+    "lastYear": 668,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zongzhang",
+    "name": "总章",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 668,
+    "lastYear": 670,
+    "note": "乾封三年（668年）三月改元总章。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "總章"
+    ]
+  },
+  {
+    "id": "xianheng",
+    "name": "咸亨",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 670,
+    "lastYear": 674,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shangyuan",
+    "name": "上元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 674,
+    "lastYear": 676,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yifeng",
+    "name": "仪凤",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 676,
+    "lastYear": 679,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "儀鳳"
+    ]
+  },
+  {
+    "id": "diaolu",
+    "name": "调露",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 679,
+    "lastYear": 680,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "調露"
+    ]
+  },
+  {
+    "id": "yonglong",
+    "name": "永隆",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 680,
+    "lastYear": 681,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaiyao",
+    "name": "开耀",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 681,
+    "lastYear": 682,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開耀"
+    ]
+  },
+  {
+    "id": "yongchun",
+    "name": "永淳",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 682,
+    "lastYear": 683,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "hongdao",
+    "name": "弘道",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhi",
+    "firstYear": 683,
+    "lastYear": 683,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "sisheng",
+    "name": "嗣圣",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixian",
+    "firstYear": 684,
+    "lastYear": 684,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "嗣聖"
+    ]
+  },
+  {
+    "id": "wenming",
+    "name": "文明",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lidan",
+    "firstYear": 684,
+    "lastYear": 684,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangzhai",
+    "name": "光宅",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 684,
+    "lastYear": 684,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chuigong",
+    "name": "垂拱",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 685,
+    "lastYear": 688,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongchang-tang",
+    "name": "永昌",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 689,
+    "lastYear": 689,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zaichu",
+    "name": "载初",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 690,
+    "lastYear": 690,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "載初"
+    ]
+  },
+  {
+    "id": "tianshou",
+    "name": "天授",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 690,
+    "lastYear": 692,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "ruyi",
+    "name": "如意",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 692,
+    "lastYear": 692,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "changshou",
+    "name": "长寿",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 692,
+    "lastYear": 694,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "長壽"
+    ]
+  },
+  {
+    "id": "yanzai",
+    "name": "延载",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 694,
+    "lastYear": 694,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "延載"
+    ]
+  },
+  {
+    "id": "zhengsheng",
+    "name": "证圣",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 695,
+    "lastYear": 695,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "證聖"
+    ]
+  },
+  {
+    "id": "tiancewansui",
+    "name": "天册万岁",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 695,
+    "lastYear": 695,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天冊萬歲"
+    ]
+  },
+  {
+    "id": "wansuidengfeng",
+    "name": "万岁登封",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 696,
+    "lastYear": 696,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "萬歲登封"
+    ]
+  },
+  {
+    "id": "wansuitongtian",
+    "name": "万岁通天",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 696,
+    "lastYear": 697,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "萬歲通天"
+    ]
+  },
+  {
+    "id": "shengong",
+    "name": "神功",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 697,
+    "lastYear": 697,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengli",
+    "name": "圣历",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 698,
+    "lastYear": 700,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "聖歷"
+    ]
+  },
+  {
+    "id": "jiushi",
+    "name": "久视",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 700,
+    "lastYear": 700,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "久視"
+    ]
+  },
+  {
+    "id": "dazu",
+    "name": "大足",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 701,
+    "lastYear": 701,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "changan",
+    "name": "长安",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "wuzetian",
+    "firstYear": 701,
+    "lastYear": 705,
+    "note": "长安五年（705年）正月张柬之等发动政变，中宗复位。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "長安"
+    ]
+  },
+  {
+    "id": "shenlong",
+    "name": "神龙",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixian",
+    "firstYear": 705,
+    "lastYear": 707,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "神龍"
+    ]
+  },
+  {
+    "id": "jinglong",
+    "name": "景龙",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixian",
+    "firstYear": 707,
+    "lastYear": 710,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "景龍"
+    ]
+  },
+  {
+    "id": "tanglong",
+    "name": "唐隆",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lidan",
+    "firstYear": 710,
+    "lastYear": 710,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingyun",
+    "name": "景云",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lidan",
+    "firstYear": 710,
+    "lastYear": 712,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "景雲"
+    ]
+  },
+  {
+    "id": "taiji",
+    "name": "太极",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lidan",
+    "firstYear": 712,
+    "lastYear": 712,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太極"
+    ]
+  },
+  {
+    "id": "yanhe-tang",
+    "name": "延和",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lidan",
+    "firstYear": 712,
+    "lastYear": 712,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiantian",
+    "name": "先天",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lilongji",
+    "firstYear": 712,
+    "lastYear": 713,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaiyuan",
+    "name": "开元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lilongji",
+    "firstYear": 713,
+    "lastYear": 741,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開元"
+    ]
+  },
+  {
+    "id": "tianbao-tang",
+    "name": "天宝",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lilongji",
+    "firstYear": 742,
+    "lastYear": 756,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天寶"
+    ]
+  },
+  {
+    "id": "zhide",
+    "name": "至德",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liheng",
+    "firstYear": 756,
+    "lastYear": 758,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianyuan",
+    "name": "乾元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liheng",
+    "firstYear": 758,
+    "lastYear": 760,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shangyuan-su",
+    "name": "上元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liheng",
+    "firstYear": 760,
+    "lastYear": 761,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoying",
+    "name": "宝应",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyu-tang",
+    "firstYear": 762,
+    "lastYear": 763,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶應"
+    ]
+  },
+  {
+    "id": "guangde",
+    "name": "广德",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyu-tang",
+    "firstYear": 763,
+    "lastYear": 764,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣德"
+    ]
+  },
+  {
+    "id": "yongtai",
+    "name": "永泰",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyu-tang",
+    "firstYear": 765,
+    "lastYear": 766,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dali",
+    "name": "大历",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyu-tang",
+    "firstYear": 766,
+    "lastYear": 779,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大曆"
+    ]
+  },
+  {
+    "id": "jianzhong",
+    "name": "建中",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lishi",
+    "firstYear": 780,
+    "lastYear": 783,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xingyuan",
+    "name": "兴元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lishi",
+    "firstYear": 784,
+    "lastYear": 784,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興元"
+    ]
+  },
+  {
+    "id": "zhenyuan",
+    "name": "贞元",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lishi",
+    "firstYear": 785,
+    "lastYear": 805,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞元"
+    ]
+  },
+  {
+    "id": "yongzhen",
+    "name": "永贞",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lisong",
+    "firstYear": 805,
+    "lastYear": 805,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "永貞"
+    ]
+  },
+  {
+    "id": "yuanhe-tang",
+    "name": "元和",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lichun",
+    "firstYear": 806,
+    "lastYear": 820,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "changqing",
+    "name": "长庆",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liheng-mu",
+    "firstYear": 821,
+    "lastYear": 824,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "長慶"
+    ]
+  },
+  {
+    "id": "baoli",
+    "name": "宝历",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhan",
+    "firstYear": 825,
+    "lastYear": 827,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶曆"
+    ]
+  },
+  {
+    "id": "dahe",
+    "name": "大和",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liang-tang",
+    "firstYear": 827,
+    "lastYear": 835,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaicheng",
+    "name": "开成",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liang-tang",
+    "firstYear": 836,
+    "lastYear": 840,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開成"
+    ]
+  },
+  {
+    "id": "huichang",
+    "name": "会昌",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liyan",
+    "firstYear": 841,
+    "lastYear": 846,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "會昌"
+    ]
+  },
+  {
+    "id": "dazhong",
+    "name": "大中",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lichen",
+    "firstYear": 847,
+    "lastYear": 860,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiantong",
+    "name": "咸通",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "licui",
+    "firstYear": 860,
+    "lastYear": 874,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianfu",
+    "name": "乾符",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixuan",
+    "firstYear": 874,
+    "lastYear": 879,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangming",
+    "name": "广明",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixuan",
+    "firstYear": 880,
+    "lastYear": 881,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣明"
+    ]
+  },
+  {
+    "id": "zhonghe",
+    "name": "中和",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixuan",
+    "firstYear": 881,
+    "lastYear": 885,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangqi",
+    "name": "光启",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixuan",
+    "firstYear": 885,
+    "lastYear": 888,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "光啟"
+    ]
+  },
+  {
+    "id": "wende",
+    "name": "文德",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lixuan",
+    "firstYear": 888,
+    "lastYear": 888,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "longji",
+    "name": "龙纪",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 889,
+    "lastYear": 889,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍紀"
+    ]
+  },
+  {
+    "id": "dashun-tang",
+    "name": "大顺",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 890,
+    "lastYear": 891,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大順"
+    ]
+  },
+  {
+    "id": "jingfu",
+    "name": "景福",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 892,
+    "lastYear": 893,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianning",
+    "name": "乾宁",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 894,
+    "lastYear": 898,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "乾寧"
+    ]
+  },
+  {
+    "id": "guanghua",
+    "name": "光化",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 898,
+    "lastYear": 901,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianfu-tang",
+    "name": "天复",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "liye",
+    "firstYear": 901,
+    "lastYear": 904,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天復"
+    ]
+  },
+  {
+    "id": "tianyou",
+    "name": "天祐",
+    "kind": "era",
+    "regimeId": "tang",
+    "rulerId": "lizhu",
+    "firstYear": 904,
+    "lastYear": 907,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaiping",
+    "name": "开平",
+    "kind": "era",
+    "regimeId": "houliang-wd",
+    "rulerId": "zhuwen",
+    "firstYear": 907,
+    "lastYear": 911,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開平"
+    ]
+  },
+  {
+    "id": "qianhua",
+    "name": "乾化",
+    "kind": "era",
+    "regimeId": "houliang-wd",
+    "rulerId": "zhuwen",
+    "firstYear": 911,
+    "lastYear": 915,
+    "note": "乾化三年（913年）朱友贞即位后沿用。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenming-hl",
+    "name": "贞明",
+    "kind": "era",
+    "regimeId": "houliang-wd",
+    "rulerId": "zhuyouzhen",
+    "firstYear": 915,
+    "lastYear": 921,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞明"
+    ]
+  },
+  {
+    "id": "longde",
+    "name": "龙德",
+    "kind": "era",
+    "regimeId": "houliang-wd",
+    "rulerId": "zhuyouzhen",
+    "firstYear": 921,
+    "lastYear": 923,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍德"
+    ]
+  },
+  {
+    "id": "tongguang",
+    "name": "同光",
+    "kind": "era",
+    "regimeId": "houtang",
+    "rulerId": "likeyong",
+    "firstYear": 923,
+    "lastYear": 926,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiancheng",
+    "name": "天成",
+    "kind": "era",
+    "regimeId": "houtang",
+    "rulerId": "lisiyuan",
+    "firstYear": 926,
+    "lastYear": 930,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "changxing",
+    "name": "长兴",
+    "kind": "era",
+    "regimeId": "houtang",
+    "rulerId": "lisiyuan",
+    "firstYear": 930,
+    "lastYear": 933,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "長興"
+    ]
+  },
+  {
+    "id": "yingshun",
+    "name": "应顺",
+    "kind": "era",
+    "regimeId": "houtang",
+    "rulerId": "liconghou",
+    "firstYear": 934,
+    "lastYear": 934,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "應順"
+    ]
+  },
+  {
+    "id": "qingtai",
+    "name": "清泰",
+    "kind": "era",
+    "regimeId": "houtang",
+    "rulerId": "licongke",
+    "firstYear": 934,
+    "lastYear": 936,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianfu-houjin",
+    "name": "天福",
+    "kind": "era",
+    "regimeId": "houjin-wd",
+    "rulerId": "shijingtang",
+    "firstYear": 936,
+    "lastYear": 944,
+    "note": "天福八年（943年）出帝即位后沿用。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaiyun",
+    "name": "开运",
+    "kind": "era",
+    "regimeId": "houjin-wd",
+    "rulerId": "shichonggui",
+    "firstYear": 944,
+    "lastYear": 946,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開運"
+    ]
+  },
+  {
+    "id": "tianfu-han",
+    "name": "天福",
+    "kind": "era",
+    "regimeId": "houhan-wd",
+    "rulerId": "liuzhiyuan",
+    "firstYear": 947,
+    "lastYear": 947,
+    "note": "后汉建国初沿用后晋天福年号，是为天福十二年。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianyou",
+    "name": "乾祐",
+    "kind": "era",
+    "regimeId": "houhan-wd",
+    "rulerId": "liuchengyou",
+    "firstYear": 948,
+    "lastYear": 950,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangshun",
+    "name": "广顺",
+    "kind": "era",
+    "regimeId": "houzhou",
+    "rulerId": "guowei",
+    "firstYear": 951,
+    "lastYear": 953,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣順"
+    ]
+  },
+  {
+    "id": "xiande",
+    "name": "显德",
+    "kind": "era",
+    "regimeId": "houzhou",
+    "rulerId": "chaichong",
+    "firstYear": 954,
+    "lastYear": 960,
+    "note": "显德七年（960年）赵匡胤陈桥兵变，建立北宋。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "顯德"
+    ]
+  },
+  {
+    "id": "wuyi",
+    "name": "武义",
+    "kind": "era",
+    "regimeId": "wu",
+    "rulerId": "yangpu",
+    "firstYear": 920,
+    "lastYear": 921,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "武義"
+    ]
+  },
+  {
+    "id": "shunyi",
+    "name": "顺义",
+    "kind": "era",
+    "regimeId": "wu",
+    "rulerId": "yangpu",
+    "firstYear": 921,
+    "lastYear": 927,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "順義"
+    ]
+  },
+  {
+    "id": "qianzhen",
+    "name": "乾贞",
+    "kind": "era",
+    "regimeId": "wu",
+    "rulerId": "yangpu",
+    "firstYear": 927,
+    "lastYear": 929,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "乾貞"
+    ]
+  },
+  {
+    "id": "dahe-wu",
+    "name": "大和",
+    "kind": "era",
+    "regimeId": "wu",
+    "rulerId": "yangpu",
+    "firstYear": 929,
+    "lastYear": 935,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianzuo",
+    "name": "天祚",
+    "kind": "era",
+    "regimeId": "wu",
+    "rulerId": "yangpu",
+    "firstYear": 935,
+    "lastYear": 937,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shengyuan",
+    "name": "升元",
+    "kind": "era",
+    "regimeId": "nantang",
+    "rulerId": "libian",
+    "firstYear": 937,
+    "lastYear": 943,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoda-nantang",
+    "name": "保大",
+    "kind": "era",
+    "regimeId": "nantang",
+    "rulerId": "lijing",
+    "firstYear": 943,
+    "lastYear": 957,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhongxing-tang",
+    "name": "中兴",
+    "kind": "era",
+    "regimeId": "nantang",
+    "rulerId": "lijing",
+    "firstYear": 958,
+    "lastYear": 958,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "中興"
+    ]
+  },
+  {
+    "id": "jiaotai",
+    "name": "交泰",
+    "kind": "era",
+    "regimeId": "nantang",
+    "rulerId": "lijing",
+    "firstYear": 958,
+    "lastYear": 958,
+    "note": "交泰后南唐奉后周年号。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianbao-wuyue",
+    "name": "天宝",
+    "kind": "era",
+    "regimeId": "wuyue",
+    "rulerId": "qianliu",
+    "firstYear": 908,
+    "lastYear": 912,
+    "note": "912年后吴越改用后梁、后唐年号，至924年复改元宝大。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天寶"
+    ]
+  },
+  {
+    "id": "baoda-wuyue",
+    "name": "宝大",
+    "kind": "era",
+    "regimeId": "wuyue",
+    "rulerId": "qianliu",
+    "firstYear": 924,
+    "lastYear": 925,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶大"
+    ]
+  },
+  {
+    "id": "baozheng",
+    "name": "宝正",
+    "kind": "era",
+    "regimeId": "wuyue",
+    "rulerId": "qianliu",
+    "firstYear": 926,
+    "lastYear": 931,
+    "note": "其余年份多用中原王朝年号。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶正"
+    ]
+  },
+  {
+    "id": "longqi",
+    "name": "龙启",
+    "kind": "era",
+    "regimeId": "min",
+    "rulerId": "wangyanjun",
+    "firstYear": 933,
+    "lastYear": 934,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "龍啟"
+    ]
+  },
+  {
+    "id": "yonghe-min",
+    "name": "永和",
+    "kind": "era",
+    "regimeId": "min",
+    "rulerId": "wangchang",
+    "firstYear": 935,
+    "lastYear": 936,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tongwen",
+    "name": "通文",
+    "kind": "era",
+    "regimeId": "min",
+    "rulerId": "wangchang",
+    "firstYear": 936,
+    "lastYear": 939,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yonglong-min",
+    "name": "永隆",
+    "kind": "era",
+    "regimeId": "min",
+    "rulerId": "wangxi",
+    "firstYear": 939,
+    "lastYear": 944,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiande-min",
+    "name": "天德",
+    "kind": "era",
+    "regimeId": "yin",
+    "rulerId": "wangyanzheng",
+    "firstYear": 943,
+    "lastYear": 945,
+    "note": "王延政943年于建州称帝，国号殷，与闽王曦纪年并行。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianheng",
+    "name": "乾亨",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liuyan",
+    "firstYear": 917,
+    "lastYear": 925,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "bailong",
+    "name": "白龙",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liuyan",
+    "firstYear": 925,
+    "lastYear": 928,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "白龍"
+    ]
+  },
+  {
+    "id": "dayou",
+    "name": "大有",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liuyan",
+    "firstYear": 928,
+    "lastYear": 942,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangtian-nh",
+    "name": "光天",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liubin",
+    "firstYear": 942,
+    "lastYear": 943,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yingqian",
+    "name": "应乾",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liucheng",
+    "firstYear": 943,
+    "lastYear": 943,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "應乾"
+    ]
+  },
+  {
+    "id": "qianhe",
+    "name": "乾和",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liucheng",
+    "firstYear": 943,
+    "lastYear": 958,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dabao-nh",
+    "name": "大宝",
+    "kind": "era",
+    "regimeId": "nanhan",
+    "rulerId": "liuchang",
+    "firstYear": 958,
+    "lastYear": 971,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大寶"
+    ]
+  },
+  {
+    "id": "wucheng-shu",
+    "name": "武成",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangjian",
+    "firstYear": 908,
+    "lastYear": 910,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongping-shu",
+    "name": "永平",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangjian",
+    "firstYear": 911,
+    "lastYear": 915,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tongzheng",
+    "name": "通正",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangjian",
+    "firstYear": 916,
+    "lastYear": 916,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianhan-shu",
+    "name": "天汉",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangjian",
+    "firstYear": 917,
+    "lastYear": 917,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天漢"
+    ]
+  },
+  {
+    "id": "guangtian-qianshu",
+    "name": "光天",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangjian",
+    "firstYear": 918,
+    "lastYear": 918,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qiande-shu",
+    "name": "乾德",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangyan",
+    "firstYear": 919,
+    "lastYear": 924,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiankang-shu",
+    "name": "咸康",
+    "kind": "era",
+    "regimeId": "qianshu",
+    "rulerId": "wangyan",
+    "firstYear": 925,
+    "lastYear": 925,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "mingde",
+    "name": "明德",
+    "kind": "era",
+    "regimeId": "houshu",
+    "rulerId": "mengzhixiang",
+    "firstYear": 934,
+    "lastYear": 937,
+    "note": "孟知祥934年称帝，明德元年即934年；孟昶即位后沿用。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangzheng",
+    "name": "广政",
+    "kind": "era",
+    "regimeId": "houshu",
+    "rulerId": "mengchang",
+    "firstYear": 938,
+    "lastYear": 965,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣政"
+    ]
+  },
+  {
+    "id": "qianyou-beihan",
+    "name": "乾祐",
+    "kind": "era",
+    "regimeId": "beihan",
+    "rulerId": "liuchong",
+    "firstYear": 951,
+    "lastYear": 956,
+    "note": "北汉初沿用后汉乾祐年号。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianhui-nanhan",
+    "name": "天会",
+    "kind": "era",
+    "regimeId": "beihan",
+    "rulerId": "liujun-beihan",
+    "firstYear": 957,
+    "lastYear": 973,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天會"
+    ]
+  },
+  {
+    "id": "guangyun-beihan",
+    "name": "广运",
+    "kind": "era",
+    "regimeId": "beihan",
+    "rulerId": "liujiyuan",
+    "firstYear": 974,
+    "lastYear": 979,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣運"
+    ]
+  },
+  {
+    "id": "jianlong",
+    "name": "建隆",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaokuangyin",
+    "firstYear": 960,
+    "lastYear": 963,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qiande-song",
+    "name": "乾德",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaokuangyin",
+    "firstYear": 963,
+    "lastYear": 968,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaibao",
+    "name": "开宝",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaokuangyin",
+    "firstYear": 968,
+    "lastYear": 976,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開寶"
+    ]
+  },
+  {
+    "id": "taipingxingguo",
+    "name": "太平兴国",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoguangyi",
+    "firstYear": 976,
+    "lastYear": 984,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太平興國"
+    ]
+  },
+  {
+    "id": "yongxi-song",
+    "name": "雍熙",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoguangyi",
+    "firstYear": 984,
+    "lastYear": 987,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "duangong",
+    "name": "端拱",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoguangyi",
+    "firstYear": 988,
+    "lastYear": 989,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chunhua",
+    "name": "淳化",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoguangyi",
+    "firstYear": 990,
+    "lastYear": 994,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhidao",
+    "name": "至道",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoguangyi",
+    "firstYear": 995,
+    "lastYear": 997,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianping",
+    "name": "咸平",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoheng",
+    "firstYear": 998,
+    "lastYear": 1003,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingde",
+    "name": "景德",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoheng",
+    "firstYear": 1004,
+    "lastYear": 1007,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dazhongxiangfu",
+    "name": "大中祥符",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoheng",
+    "firstYear": 1008,
+    "lastYear": 1016,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianxi-song",
+    "name": "天禧",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoheng",
+    "firstYear": 1017,
+    "lastYear": 1021,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianxing",
+    "name": "乾兴",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoheng",
+    "firstYear": 1022,
+    "lastYear": 1022,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "乾興"
+    ]
+  },
+  {
+    "id": "tiansheng",
+    "name": "天圣",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1023,
+    "lastYear": 1032,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天聖"
+    ]
+  },
+  {
+    "id": "mingdao",
+    "name": "明道",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1032,
+    "lastYear": 1033,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingyou",
+    "name": "景祐",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1034,
+    "lastYear": 1038,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoyuan",
+    "name": "宝元",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1038,
+    "lastYear": 1040,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶元"
+    ]
+  },
+  {
+    "id": "kangding",
+    "name": "康定",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1040,
+    "lastYear": 1041,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qingli",
+    "name": "庆历",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1041,
+    "lastYear": 1048,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "慶曆"
+    ]
+  },
+  {
+    "id": "huangyou",
+    "name": "皇祐",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1049,
+    "lastYear": 1054,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhihe",
+    "name": "至和",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1054,
+    "lastYear": 1056,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiayou",
+    "name": "嘉祐",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaozhen",
+    "firstYear": 1056,
+    "lastYear": 1063,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhiping",
+    "name": "治平",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoshu",
+    "firstYear": 1064,
+    "lastYear": 1067,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xining",
+    "name": "熙宁",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoxu",
+    "firstYear": 1068,
+    "lastYear": 1077,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "熙寧"
+    ]
+  },
+  {
+    "id": "yuanfeng-song",
+    "name": "元丰",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoxu",
+    "firstYear": 1078,
+    "lastYear": 1085,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元豐"
+    ]
+  },
+  {
+    "id": "yuanyou",
+    "name": "元祐",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoxu-zhe",
+    "firstYear": 1086,
+    "lastYear": 1094,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shaosheng",
+    "name": "绍圣",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoxu-zhe",
+    "firstYear": 1094,
+    "lastYear": 1098,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "紹聖"
+    ]
+  },
+  {
+    "id": "yuanfu",
+    "name": "元符",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoxu-zhe",
+    "firstYear": 1098,
+    "lastYear": 1100,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianzhongjingguo",
+    "name": "建中靖国",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1101,
+    "lastYear": 1101,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "建中靖國"
+    ]
+  },
+  {
+    "id": "chongning",
+    "name": "崇宁",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1102,
+    "lastYear": 1106,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "崇寧"
+    ]
+  },
+  {
+    "id": "daguan",
+    "name": "大观",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1107,
+    "lastYear": 1110,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大觀"
+    ]
+  },
+  {
+    "id": "zhenghe-song",
+    "name": "政和",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1111,
+    "lastYear": 1118,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chonghe",
+    "name": "重和",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1118,
+    "lastYear": 1119,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xuanhe",
+    "name": "宣和",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaoji",
+    "firstYear": 1119,
+    "lastYear": 1125,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingkang",
+    "name": "靖康",
+    "kind": "era",
+    "regimeId": "beisong",
+    "rulerId": "zhaohuan",
+    "firstYear": 1126,
+    "lastYear": 1127,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jianyan",
+    "name": "建炎",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaogou",
+    "firstYear": 1127,
+    "lastYear": 1130,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shaoxing",
+    "name": "绍兴",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaogou",
+    "firstYear": 1131,
+    "lastYear": 1162,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "紹興"
+    ]
+  },
+  {
+    "id": "longxing",
+    "name": "隆兴",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoshen",
+    "firstYear": 1163,
+    "lastYear": 1164,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "隆興"
+    ]
+  },
+  {
+    "id": "qiandao",
+    "name": "乾道",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoshen",
+    "firstYear": 1165,
+    "lastYear": 1173,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chunxi",
+    "name": "淳熙",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoshen",
+    "firstYear": 1174,
+    "lastYear": 1189,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shaoxi",
+    "name": "绍熙",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaodun",
+    "firstYear": 1190,
+    "lastYear": 1194,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "紹熙"
+    ]
+  },
+  {
+    "id": "qingyuan",
+    "name": "庆元",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaokuo",
+    "firstYear": 1195,
+    "lastYear": 1200,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "慶元"
+    ]
+  },
+  {
+    "id": "jiatai",
+    "name": "嘉泰",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaokuo",
+    "firstYear": 1201,
+    "lastYear": 1204,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaixi",
+    "name": "开禧",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaokuo",
+    "firstYear": 1205,
+    "lastYear": 1207,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開禧"
+    ]
+  },
+  {
+    "id": "jiading",
+    "name": "嘉定",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaokuo",
+    "firstYear": 1208,
+    "lastYear": 1224,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoqing",
+    "name": "宝庆",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1225,
+    "lastYear": 1227,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶慶"
+    ]
+  },
+  {
+    "id": "shaoding",
+    "name": "绍定",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1228,
+    "lastYear": 1233,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "紹定"
+    ]
+  },
+  {
+    "id": "duanping",
+    "name": "端平",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1234,
+    "lastYear": 1236,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jiaxi",
+    "name": "嘉熙",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1237,
+    "lastYear": 1240,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chunyou",
+    "name": "淳祐",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1241,
+    "lastYear": 1252,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoyou",
+    "name": "宝祐",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1253,
+    "lastYear": 1258,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶祐"
+    ]
+  },
+  {
+    "id": "kaiqing",
+    "name": "开庆",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1259,
+    "lastYear": 1259,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開慶"
+    ]
+  },
+  {
+    "id": "jingding",
+    "name": "景定",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoyun",
+    "firstYear": 1260,
+    "lastYear": 1264,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xianchun",
+    "name": "咸淳",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoqi",
+    "firstYear": 1265,
+    "lastYear": 1274,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "deyou",
+    "name": "德祐",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoxian",
+    "firstYear": 1275,
+    "lastYear": 1276,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingyan",
+    "name": "景炎",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaoshi",
+    "firstYear": 1276,
+    "lastYear": 1278,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "xiangxing",
+    "name": "祥兴",
+    "kind": "era",
+    "regimeId": "nansong",
+    "rulerId": "zhaobing",
+    "firstYear": 1278,
+    "lastYear": 1279,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "祥興"
+    ]
+  },
+  {
+    "id": "shence",
+    "name": "神册",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluabaoji",
+    "firstYear": 916,
+    "lastYear": 922,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "神冊"
+    ]
+  },
+  {
+    "id": "tianzan",
+    "name": "天赞",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluabaoji",
+    "firstYear": 922,
+    "lastYear": 926,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天贊"
+    ]
+  },
+  {
+    "id": "tianxian",
+    "name": "天显",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeludeguang",
+    "firstYear": 926,
+    "lastYear": 938,
+    "note": "辽太祖崩后述律后称制，太宗即位后沿用天显年号。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天顯"
+    ]
+  },
+  {
+    "id": "huitong",
+    "name": "会同",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeludeguang",
+    "firstYear": 938,
+    "lastYear": 947,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "會同"
+    ]
+  },
+  {
+    "id": "datong-liao",
+    "name": "大同",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeludeguang",
+    "firstYear": 947,
+    "lastYear": 947,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianlu",
+    "name": "天禄",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluruan",
+    "firstYear": 947,
+    "lastYear": 951,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天祿"
+    ]
+  },
+  {
+    "id": "yingli",
+    "name": "应历",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yelujing",
+    "firstYear": 951,
+    "lastYear": 969,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "應歷"
+    ]
+  },
+  {
+    "id": "baoning",
+    "name": "保宁",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluxian",
+    "firstYear": 969,
+    "lastYear": 979,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "保寧"
+    ]
+  },
+  {
+    "id": "qianheng-liao",
+    "name": "乾亨",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluxian",
+    "firstYear": 979,
+    "lastYear": 982,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tonghe",
+    "name": "统和",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yelulongxu",
+    "firstYear": 983,
+    "lastYear": 1012,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "統和"
+    ]
+  },
+  {
+    "id": "kaitai",
+    "name": "开泰",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yelulongxu",
+    "firstYear": 1012,
+    "lastYear": 1021,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開泰"
+    ]
+  },
+  {
+    "id": "taiping-liao",
+    "name": "太平",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yelulongxu",
+    "firstYear": 1021,
+    "lastYear": 1031,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "jingfu-liao",
+    "name": "景福",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluzongzhen",
+    "firstYear": 1031,
+    "lastYear": 1032,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chongxi",
+    "name": "重熙",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluzongzhen",
+    "firstYear": 1032,
+    "lastYear": 1055,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qingning",
+    "name": "清宁",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluhongji",
+    "firstYear": 1055,
+    "lastYear": 1064,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "清寧"
+    ]
+  },
+  {
+    "id": "xianyong",
+    "name": "咸雍",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluhongji",
+    "firstYear": 1065,
+    "lastYear": 1074,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dakang",
+    "name": "大康",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluhongji",
+    "firstYear": 1075,
+    "lastYear": 1084,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daan-liao",
+    "name": "大安",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluhongji",
+    "firstYear": 1085,
+    "lastYear": 1094,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shouchang",
+    "name": "寿昌",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluhongji",
+    "firstYear": 1095,
+    "lastYear": 1101,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "壽昌"
+    ]
+  },
+  {
+    "id": "qiantong",
+    "name": "乾统",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluyanxi",
+    "firstYear": 1101,
+    "lastYear": 1110,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "乾統"
+    ]
+  },
+  {
+    "id": "tianqing-liao",
+    "name": "天庆",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluyanxi",
+    "firstYear": 1111,
+    "lastYear": 1120,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天慶"
+    ]
+  },
+  {
+    "id": "baoda-liao",
+    "name": "保大",
+    "kind": "era",
+    "regimeId": "liao",
+    "rulerId": "yeluyanxi",
+    "firstYear": 1121,
+    "lastYear": 1125,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "shouguo",
+    "name": "收国",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanaguda",
+    "firstYear": 1115,
+    "lastYear": 1116,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "收國"
+    ]
+  },
+  {
+    "id": "tianfu-jin",
+    "name": "天辅",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanaguda",
+    "firstYear": 1117,
+    "lastYear": 1123,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天輔"
+    ]
+  },
+  {
+    "id": "tianhui-jin",
+    "name": "天会",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyansheng",
+    "firstYear": 1123,
+    "lastYear": 1137,
+    "note": "熙宗即位后沿用天会年号至1137年。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天會"
+    ]
+  },
+  {
+    "id": "tianjuan",
+    "name": "天眷",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyandan",
+    "firstYear": 1138,
+    "lastYear": 1140,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangtong",
+    "name": "皇统",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyandan",
+    "firstYear": 1141,
+    "lastYear": 1149,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "皇統"
+    ]
+  },
+  {
+    "id": "tiande-jin",
+    "name": "天德",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanliang",
+    "firstYear": 1149,
+    "lastYear": 1153,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenyuan-jin",
+    "name": "贞元",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanliang",
+    "firstYear": 1153,
+    "lastYear": 1156,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞元"
+    ]
+  },
+  {
+    "id": "zhenglong",
+    "name": "正隆",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanliang",
+    "firstYear": 1156,
+    "lastYear": 1161,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dading-jin",
+    "name": "大定",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanyong",
+    "firstYear": 1161,
+    "lastYear": 1189,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "mingchang",
+    "name": "明昌",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanjing",
+    "firstYear": 1190,
+    "lastYear": 1196,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chengan",
+    "name": "承安",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanjing",
+    "firstYear": 1196,
+    "lastYear": 1200,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taihe-jurchen",
+    "name": "泰和",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanjing",
+    "firstYear": 1201,
+    "lastYear": 1208,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daan-jin",
+    "name": "大安",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanyongji",
+    "firstYear": 1209,
+    "lastYear": 1212,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "chongqing",
+    "name": "崇庆",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanyongji",
+    "firstYear": 1212,
+    "lastYear": 1213,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "崇慶"
+    ]
+  },
+  {
+    "id": "zhining",
+    "name": "至宁",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanyongji",
+    "firstYear": 1213,
+    "lastYear": 1213,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "至寧"
+    ]
+  },
+  {
+    "id": "zhenyou",
+    "name": "贞祐",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanxun",
+    "firstYear": 1213,
+    "lastYear": 1217,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞祐"
+    ]
+  },
+  {
+    "id": "xingding",
+    "name": "兴定",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanxun",
+    "firstYear": 1217,
+    "lastYear": 1222,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "興定"
+    ]
+  },
+  {
+    "id": "yuanguang-jin",
+    "name": "元光",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanxun",
+    "firstYear": 1222,
+    "lastYear": 1223,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengda",
+    "name": "正大",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanshouxu",
+    "firstYear": 1224,
+    "lastYear": 1231,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "kaixing",
+    "name": "开兴",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanshouxu",
+    "firstYear": 1232,
+    "lastYear": 1232,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開興"
+    ]
+  },
+  {
+    "id": "tianxing-jin",
+    "name": "天兴",
+    "kind": "era",
+    "regimeId": "jin",
+    "rulerId": "wanyanshouxu",
+    "firstYear": 1232,
+    "lastYear": 1234,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天興"
+    ]
+  },
+  {
+    "id": "xiandao",
+    "name": "显道",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liyuanhao",
+    "firstYear": 1032,
+    "lastYear": 1034,
+    "note": "1038年元昊称帝前已建元显道。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "顯道"
+    ]
+  },
+  {
+    "id": "kaiyun-xixia",
+    "name": "开运",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liyuanhao",
+    "firstYear": 1034,
+    "lastYear": 1034,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "開運"
+    ]
+  },
+  {
+    "id": "guangyun-xixia",
+    "name": "广运",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liyuanhao",
+    "firstYear": 1034,
+    "lastYear": 1036,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "廣運"
+    ]
+  },
+  {
+    "id": "daqing-xixia",
+    "name": "大庆",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liyuanhao",
+    "firstYear": 1036,
+    "lastYear": 1038,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大慶"
+    ]
+  },
+  {
+    "id": "tianshoulifayan",
+    "name": "天授礼法延祚",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liyuanhao",
+    "firstYear": 1038,
+    "lastYear": 1048,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天授禮法延祚"
+    ]
+  },
+  {
+    "id": "yansiningguo",
+    "name": "延嗣宁国",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liliangzuo",
+    "firstYear": 1049,
+    "lastYear": 1049,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "延嗣寧國"
+    ]
+  },
+  {
+    "id": "tianyouchuisheng",
+    "name": "天祐垂圣",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liliangzuo",
+    "firstYear": 1050,
+    "lastYear": 1052,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天祐垂聖"
+    ]
+  },
+  {
+    "id": "fushengchengdao",
+    "name": "福圣承道",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liliangzuo",
+    "firstYear": 1053,
+    "lastYear": 1056,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "福聖承道"
+    ]
+  },
+  {
+    "id": "duodu",
+    "name": "奲都",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liliangzuo",
+    "firstYear": 1057,
+    "lastYear": 1062,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "gonghua",
+    "name": "拱化",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liliangzuo",
+    "firstYear": 1063,
+    "lastYear": 1067,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qiandao-xixia",
+    "name": "乾道",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "libingchang",
+    "firstYear": 1068,
+    "lastYear": 1069,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiancilisheng-guoqing",
+    "name": "天赐礼盛国庆",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "libingchang",
+    "firstYear": 1070,
+    "lastYear": 1074,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天賜禮盛國慶"
+    ]
+  },
+  {
+    "id": "daan-xixia",
+    "name": "大安",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "libingchang",
+    "firstYear": 1075,
+    "lastYear": 1085,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tiananliding",
+    "name": "天安礼定",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "libingchang",
+    "firstYear": 1086,
+    "lastYear": 1086,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天安禮定"
+    ]
+  },
+  {
+    "id": "tianyi-zhiping",
+    "name": "天仪治平",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1087,
+    "lastYear": 1089,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天儀治平"
+    ]
+  },
+  {
+    "id": "tianyouminan",
+    "name": "天祐民安",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1090,
+    "lastYear": 1097,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yongan-xixia",
+    "name": "永安",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1098,
+    "lastYear": 1100,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhenguan-xixia",
+    "name": "贞观",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1101,
+    "lastYear": 1113,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "貞觀"
+    ]
+  },
+  {
+    "id": "yongning-xixia",
+    "name": "雍宁",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1114,
+    "lastYear": 1118,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "雍寧"
+    ]
+  },
+  {
+    "id": "yuande",
+    "name": "元德",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1119,
+    "lastYear": 1127,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhengde-xixia",
+    "name": "正德",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1127,
+    "lastYear": 1134,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "dade-xixia",
+    "name": "大德",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "liqianshun",
+    "firstYear": 1135,
+    "lastYear": 1139,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "daqing-xixia2",
+    "name": "大庆",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lirenxiao",
+    "firstYear": 1140,
+    "lastYear": 1143,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "大慶"
+    ]
+  },
+  {
+    "id": "renqing",
+    "name": "人庆",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lirenxiao",
+    "firstYear": 1144,
+    "lastYear": 1148,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "人慶"
+    ]
+  },
+  {
+    "id": "tiansheng-xixia",
+    "name": "天盛",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lirenxiao",
+    "firstYear": 1149,
+    "lastYear": 1169,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianyou-xixia",
+    "name": "乾祐",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lirenxiao",
+    "firstYear": 1170,
+    "lastYear": 1193,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianqing-xixia",
+    "name": "天庆",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lichunyou",
+    "firstYear": 1194,
+    "lastYear": 1205,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天慶"
+    ]
+  },
+  {
+    "id": "yingtian-xixia",
+    "name": "应天",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lianquan",
+    "firstYear": 1206,
+    "lastYear": 1209,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "應天"
+    ]
+  },
+  {
+    "id": "huangjian-xixia",
+    "name": "皇建",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lianquan",
+    "firstYear": 1210,
+    "lastYear": 1211,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "guangding",
+    "name": "光定",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lizunxu",
+    "firstYear": 1211,
+    "lastYear": 1223,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "qianding",
+    "name": "乾定",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lidewang",
+    "firstYear": 1224,
+    "lastYear": 1226,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "baoyi",
+    "name": "宝义",
+    "kind": "era",
+    "regimeId": "xixia",
+    "rulerId": "lixian-xixia",
+    "firstYear": 1226,
+    "lastYear": 1227,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "寶義"
+    ]
+  },
+  {
+    "id": "zhongtong",
+    "name": "中统",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "hubilie",
+    "firstYear": 1260,
+    "lastYear": 1264,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "中統"
+    ]
+  },
+  {
+    "id": "zhiyuan",
+    "name": "至元",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "hubilie",
+    "firstYear": 1264,
+    "lastYear": 1294,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "yuanzhen",
+    "name": "元贞",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tiemuer",
+    "firstYear": 1295,
+    "lastYear": 1297,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元貞"
+    ]
+  },
+  {
+    "id": "dade-yuan",
+    "name": "大德",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tiemuer",
+    "firstYear": 1297,
+    "lastYear": 1307,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhida",
+    "name": "至大",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "haishan",
+    "firstYear": 1308,
+    "lastYear": 1311,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "huangqing",
+    "name": "皇庆",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "aiyulibali-bada",
+    "firstYear": 1312,
+    "lastYear": 1313,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "皇慶"
+    ]
+  },
+  {
+    "id": "yanyou",
+    "name": "延祐",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "aiyulibali-bada",
+    "firstYear": 1314,
+    "lastYear": 1320,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhizhi",
+    "name": "至治",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "shuodebala",
+    "firstYear": 1321,
+    "lastYear": 1323,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taiding",
+    "name": "泰定",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "yesuntiemuer",
+    "firstYear": 1324,
+    "lastYear": 1328,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhihe-yuan",
+    "name": "致和",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "yesuntiemuer",
+    "firstYear": 1328,
+    "lastYear": 1328,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "tianshun-yuan",
+    "name": "天顺",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "asujiba",
+    "firstYear": 1328,
+    "lastYear": 1328,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天順"
+    ]
+  },
+  {
+    "id": "tianli",
+    "name": "天历",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tutiemuer",
+    "firstYear": 1328,
+    "lastYear": 1330,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "天曆"
+    ]
+  },
+  {
+    "id": "zhishun",
+    "name": "至顺",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tutiemuer",
+    "firstYear": 1330,
+    "lastYear": 1333,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "至順"
+    ]
+  },
+  {
+    "id": "yuantong",
+    "name": "元统",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tuohuantiemuer",
+    "firstYear": 1333,
+    "lastYear": 1335,
+    "source": "中国历史纪年表",
+    "aliases": [
+      "元統"
+    ]
+  },
+  {
+    "id": "zhiyuan-hui",
+    "name": "至元",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tuohuantiemuer",
+    "firstYear": 1335,
+    "lastYear": 1340,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhizheng",
+    "name": "至正",
+    "kind": "era",
+    "regimeId": "yuan",
+    "rulerId": "tuohuantiemuer",
+    "firstYear": 1341,
+    "lastYear": 1368,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "zhaowu",
+    "name": "昭武",
+    "kind": "era",
+    "regimeId": "wuzhou",
+    "rulerId": "wusangui",
+    "firstYear": 1678,
+    "lastYear": 1678,
+    "note": "1678年三月吴三桂于衡州称帝，改元昭武，同年八月病逝。",
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "honghua",
+    "name": "洪化",
+    "kind": "era",
+    "regimeId": "wuzhou",
+    "rulerId": "wushifan",
+    "firstYear": 1679,
+    "lastYear": 1681,
+    "source": "中国历史纪年表"
+  },
+  {
+    "id": "taipingtianguo",
+    "name": "太平天国",
+    "kind": "era",
+    "regimeId": "taiping",
+    "rulerId": "hongxiuquan",
+    "firstYear": 1851,
+    "lastYear": 1864,
+    "note": "1851年金田起义建号太平天国，1864年天京陷落。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "太平天國"
+    ]
+  },
+  {
+    "id": "hongxian",
+    "name": "洪宪",
+    "kind": "era",
+    "regimeId": "hongxian",
+    "rulerId": "yuanshikai",
+    "firstYear": 1916,
+    "lastYear": 1916,
+    "note": "1916年1月1日袁世凯称帝改元洪宪，3月22日取消帝制。",
+    "source": "中国历史纪年表",
+    "aliases": [
+      "洪憲"
+    ]
+  }
+]

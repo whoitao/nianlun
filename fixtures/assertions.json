@@ -1,0 +1,3318 @@
+[
+  {
+    "id": "ad-1632",
+    "query": "1632",
+    "expect": {
+      "type": "ad-year",
+      "year": 1632,
+      "ganzhi": "壬申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 5
+        },
+        {
+          "eraId": "tiancong",
+          "n": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1632-nian",
+    "query": "1632年",
+    "expect": {
+      "type": "ad-year",
+      "year": 1632,
+      "ganzhi": "壬申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 5
+        },
+        {
+          "eraId": "tiancong",
+          "n": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1632-gongyuan",
+    "query": "公元1632年",
+    "expect": {
+      "type": "ad-year",
+      "year": 1632,
+      "ganzhi": "壬申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 5
+        },
+        {
+          "eraId": "tiancong",
+          "n": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1644",
+    "query": "1644",
+    "expect": {
+      "type": "ad-year",
+      "year": 1644,
+      "ganzhi": "甲申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 17
+        },
+        {
+          "eraId": "shunzhi",
+          "n": 1
+        },
+        {
+          "eraId": "yongchang",
+          "n": 1
+        },
+        {
+          "eraId": "daxi-dashun",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1368",
+    "query": "1368",
+    "expect": {
+      "type": "ad-year",
+      "year": 1368,
+      "ganzhi": "戊申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "hongwu",
+          "n": 1
+        },
+        {
+          "eraId": "zhizheng",
+          "n": 28
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1912",
+    "query": "1912",
+    "expect": {
+      "type": "ad-year",
+      "year": 1912,
+      "ganzhi": "壬子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "minguo",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1931",
+    "query": "1931",
+    "expect": {
+      "type": "ad-year",
+      "year": 1931,
+      "ganzhi": "辛未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "minguo",
+          "n": 20
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg221",
+    "query": "-221",
+    "expect": {
+      "type": "ad-year",
+      "year": -221,
+      "ganzhi": "庚辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "qin-shihuang",
+          "n": 26
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg221-qian",
+    "query": "前221",
+    "expect": {
+      "type": "ad-year",
+      "year": -221,
+      "ganzhi": "庚辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "qin-shihuang",
+          "n": 26
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg221-gongyuanqian",
+    "query": "公元前221年",
+    "expect": {
+      "type": "ad-year",
+      "year": -221,
+      "ganzhi": "庚辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "qin-shihuang",
+          "n": 26
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg841",
+    "query": "前841",
+    "expect": {
+      "type": "ad-year",
+      "year": -841,
+      "ganzhi": "庚申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "gonghe",
+          "n": 1
+        },
+        {
+          "eraId": "qin-zhong",
+          "n": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg771",
+    "query": "前771",
+    "expect": {
+      "type": "ad-year",
+      "year": -771,
+      "ganzhi": "庚午",
+      "zodiac": "马",
+      "eras": [
+        {
+          "eraId": "zhou-youwang",
+          "n": 11
+        },
+        {
+          "eraId": "qin-xianggong",
+          "n": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg520",
+    "query": "前520",
+    "expect": {
+      "type": "ad-year",
+      "year": -520,
+      "ganzhi": "辛巳",
+      "zodiac": "蛇",
+      "eras": [
+        {
+          "eraId": "zhou-jingwang",
+          "n": 25
+        },
+        {
+          "eraId": "zhou-daowang",
+          "n": 1
+        },
+        {
+          "eraId": "qin-aigong",
+          "n": 17
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg441",
+    "query": "公元前441年",
+    "expect": {
+      "type": "ad-year",
+      "year": -441,
+      "ganzhi": "庚子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "zhou-zhendingwang",
+          "n": 28
+        },
+        {
+          "eraId": "zhou-aiwang",
+          "n": 1
+        },
+        {
+          "eraId": "zhou-siwang",
+          "n": 1
+        },
+        {
+          "eraId": "qin-zaogong",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg256",
+    "query": "前256",
+    "expect": {
+      "type": "ad-year",
+      "year": -256,
+      "ganzhi": "乙巳",
+      "zodiac": "蛇",
+      "eras": [
+        {
+          "eraId": "zhou-nanwang",
+          "n": 59
+        },
+        {
+          "eraId": "qin-zhaoxiangwang",
+          "n": 51
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg250",
+    "query": "前250",
+    "expect": {
+      "type": "ad-year",
+      "year": -250,
+      "ganzhi": "辛亥",
+      "zodiac": "猪",
+      "eras": [
+        {
+          "eraId": "qin-xiaowenwang",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg247",
+    "query": "-247",
+    "expect": {
+      "type": "ad-year",
+      "year": -247,
+      "ganzhi": "甲寅",
+      "zodiac": "虎",
+      "eras": [
+        {
+          "eraId": "qin-zhuangxiangwang",
+          "n": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg230",
+    "query": "前230",
+    "expect": {
+      "type": "ad-year",
+      "year": -230,
+      "ganzhi": "辛未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "qin-zhengwang",
+          "n": 17
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg206",
+    "query": "前206年",
+    "expect": {
+      "type": "ad-year",
+      "year": -206,
+      "ganzhi": "乙未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "han-gaozu",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg140",
+    "query": "前140",
+    "expect": {
+      "type": "ad-year",
+      "year": -140,
+      "ganzhi": "辛丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "jianyuan",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg104",
+    "query": "公元前104年",
+    "expect": {
+      "type": "ad-year",
+      "year": -104,
+      "ganzhi": "丁丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "taichu",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg80",
+    "query": "-80",
+    "expect": {
+      "type": "ad-year",
+      "year": -80,
+      "ganzhi": "辛丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "shiyuan",
+          "n": 7
+        },
+        {
+          "eraId": "yuanfeng-zhao",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg61",
+    "query": "-61",
+    "expect": {
+      "type": "ad-year",
+      "year": -61,
+      "ganzhi": "庚申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "yuankang",
+          "n": 5
+        },
+        {
+          "eraId": "shenjue",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg28",
+    "query": "-28",
+    "expect": {
+      "type": "ad-year",
+      "year": -28,
+      "ganzhi": "癸巳",
+      "zodiac": "蛇",
+      "eras": [
+        {
+          "eraId": "jianshi",
+          "n": 5
+        },
+        {
+          "eraId": "heping",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg84",
+    "query": "-84",
+    "expect": {
+      "type": "ad-year",
+      "year": -84,
+      "ganzhi": "丁酉",
+      "zodiac": "鸡",
+      "eras": [
+        {
+          "eraId": "shiyuan",
+          "n": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-neg87",
+    "query": "-87",
+    "expect": {
+      "type": "ad-year",
+      "year": -87,
+      "ganzhi": "甲午",
+      "zodiac": "马",
+      "eras": [
+        {
+          "eraId": "houyuan",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-158",
+    "query": "158",
+    "expect": {
+      "type": "ad-year",
+      "year": 158,
+      "ganzhi": "戊戌",
+      "zodiac": "狗",
+      "eras": [
+        {
+          "eraId": "yongshou",
+          "n": 4
+        },
+        {
+          "eraId": "yanxi",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-189",
+    "query": "189",
+    "expect": {
+      "type": "ad-year",
+      "year": 189,
+      "ganzhi": "己巳",
+      "zodiac": "蛇",
+      "eras": [
+        {
+          "eraId": "zhongping",
+          "n": 6
+        },
+        {
+          "eraId": "guangxi",
+          "n": 1
+        },
+        {
+          "eraId": "zhaoning",
+          "n": 1
+        },
+        {
+          "eraId": "yonghan",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-84",
+    "query": "84",
+    "expect": {
+      "type": "ad-year",
+      "year": 84,
+      "ganzhi": "甲申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "jianchu",
+          "n": 9
+        },
+        {
+          "eraId": "yuanhe",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-87",
+    "query": "87",
+    "expect": {
+      "type": "ad-year",
+      "year": 87,
+      "ganzhi": "丁亥",
+      "zodiac": "猪",
+      "eras": [
+        {
+          "eraId": "yuanhe",
+          "n": 4
+        },
+        {
+          "eraId": "zhanghe",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-8",
+    "query": "8",
+    "expect": {
+      "type": "ad-year",
+      "year": 8,
+      "ganzhi": "戊辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "juzhe",
+          "n": 3
+        },
+        {
+          "eraId": "chushi",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-23",
+    "query": "23",
+    "expect": {
+      "type": "ad-year",
+      "year": 23,
+      "ganzhi": "癸未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "dihuang",
+          "n": 4
+        },
+        {
+          "eraId": "gengshi",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-56",
+    "query": "56",
+    "expect": {
+      "type": "ad-year",
+      "year": 56,
+      "ganzhi": "丙辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "jianwu",
+          "n": 32
+        },
+        {
+          "eraId": "jianwu-zhongyuan",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-2025",
+    "query": "2025",
+    "expect": {
+      "type": "ad-year",
+      "year": 2025,
+      "ganzhi": "乙巳",
+      "zodiac": "蛇",
+      "eras": []
+    }
+  },
+  {
+    "id": "ad-1662",
+    "query": "1662",
+    "expect": {
+      "type": "ad-year",
+      "year": 1662,
+      "ganzhi": "壬寅",
+      "zodiac": "虎",
+      "eras": [
+        {
+          "eraId": "kangxi",
+          "n": 1
+        },
+        {
+          "eraId": "yongli",
+          "n": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1620",
+    "query": "1620",
+    "expect": {
+      "type": "ad-year",
+      "year": 1620,
+      "ganzhi": "庚申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "wanli",
+          "n": 48
+        },
+        {
+          "eraId": "taichang",
+          "n": 1
+        },
+        {
+          "eraId": "tianming",
+          "n": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1795",
+    "query": "1795",
+    "expect": {
+      "type": "ad-year",
+      "year": 1795,
+      "ganzhi": "乙卯",
+      "zodiac": "兔",
+      "eras": [
+        {
+          "eraId": "qianlong",
+          "n": 60
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1840",
+    "query": "1840",
+    "expect": {
+      "type": "ad-year",
+      "year": 1840,
+      "ganzhi": "庚子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "daoguang",
+          "n": 20
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1898",
+    "query": "1898",
+    "expect": {
+      "type": "ad-year",
+      "year": 1898,
+      "ganzhi": "戊戌",
+      "zodiac": "狗",
+      "eras": [
+        {
+          "eraId": "guangxu",
+          "n": 24
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1900",
+    "query": "1900",
+    "expect": {
+      "type": "ad-year",
+      "year": 1900,
+      "ganzhi": "庚子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "guangxu",
+          "n": 26
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1911",
+    "query": "1911",
+    "expect": {
+      "type": "ad-year",
+      "year": 1911,
+      "ganzhi": "辛亥",
+      "zodiac": "猪",
+      "eras": [
+        {
+          "eraId": "xuantong",
+          "n": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1636",
+    "query": "1636",
+    "expect": {
+      "type": "ad-year",
+      "year": 1636,
+      "ganzhi": "丙子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "tiancong",
+          "n": 10
+        },
+        {
+          "eraId": "chongde",
+          "n": 1
+        },
+        {
+          "eraId": "chongzhen",
+          "n": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1637",
+    "query": "1637",
+    "expect": {
+      "type": "ad-year",
+      "year": 1637,
+      "ganzhi": "丁丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 10
+        },
+        {
+          "eraId": "chongde",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1457",
+    "query": "1457",
+    "expect": {
+      "type": "ad-year",
+      "year": 1457,
+      "ganzhi": "丁丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "jingtai",
+          "n": 8
+        },
+        {
+          "eraId": "tianshun",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1949",
+    "query": "1949",
+    "expect": {
+      "type": "ad-year",
+      "year": 1949,
+      "ganzhi": "己丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "minguo",
+          "n": 38
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1628",
+    "query": "1628",
+    "expect": {
+      "type": "ad-year",
+      "year": 1628,
+      "ganzhi": "戊辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "chongzhen",
+          "n": 1
+        },
+        {
+          "eraId": "tiancong",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1661",
+    "query": "1661",
+    "expect": {
+      "type": "ad-year",
+      "year": 1661,
+      "ganzhi": "辛丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "shunzhi",
+          "n": 18
+        },
+        {
+          "eraId": "yongli",
+          "n": 15
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1722",
+    "query": "1722",
+    "expect": {
+      "type": "ad-year",
+      "year": 1722,
+      "ganzhi": "壬寅",
+      "zodiac": "虎",
+      "eras": [
+        {
+          "eraId": "kangxi",
+          "n": 61
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1945",
+    "query": "1945",
+    "expect": {
+      "type": "ad-year",
+      "year": 1945,
+      "ganzhi": "乙酉",
+      "zodiac": "鸡",
+      "eras": [
+        {
+          "eraId": "minguo",
+          "n": 34
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1645",
+    "query": "1645",
+    "expect": {
+      "type": "ad-year",
+      "year": 1645,
+      "ganzhi": "乙酉",
+      "zodiac": "鸡",
+      "eras": [
+        {
+          "eraId": "hongguang",
+          "n": 1
+        },
+        {
+          "eraId": "longwu",
+          "n": 1
+        },
+        {
+          "eraId": "shunzhi",
+          "n": 2
+        },
+        {
+          "eraId": "yongchang",
+          "n": 2
+        },
+        {
+          "eraId": "daxi-dashun",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-220",
+    "query": "220",
+    "expect": {
+      "type": "ad-year",
+      "year": 220,
+      "ganzhi": "庚子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "huangchu",
+          "n": 1
+        },
+        {
+          "eraId": "jianan",
+          "n": 25
+        },
+        {
+          "eraId": "yankang",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "gz-renshen",
+    "query": "壬申年",
+    "expect": {
+      "type": "ganzhi",
+      "ganzhi": "壬申",
+      "containsYears": [
+        1632,
+        1932,
+        12,
+        -49
+      ],
+      "excludesYears": [
+        1633,
+        1644
+      ]
+    }
+  },
+  {
+    "id": "gz-jiashen",
+    "query": "甲申年",
+    "expect": {
+      "type": "ganzhi",
+      "ganzhi": "甲申",
+      "containsYears": [
+        1644,
+        1944
+      ],
+      "excludesYears": [
+        1645
+      ]
+    }
+  },
+  {
+    "id": "gz-gengwu",
+    "query": "庚午年",
+    "expect": {
+      "type": "ganzhi",
+      "ganzhi": "庚午",
+      "containsYears": [
+        1930,
+        1630
+      ],
+      "excludesYears": [
+        1931
+      ]
+    }
+  },
+  {
+    "id": "gz-jiazi",
+    "query": "甲子",
+    "expect": {
+      "type": "ganzhi",
+      "ganzhi": "甲子",
+      "containsYears": [
+        4,
+        1624
+      ],
+      "excludesYears": [
+        1625
+      ]
+    }
+  },
+  {
+    "id": "era-chongzhen",
+    "query": "崇祯",
+    "expect": {
+      "type": "era",
+      "eraId": "chongzhen",
+      "firstYear": 1628,
+      "lastYear": 1644,
+      "totalYears": 17
+    }
+  },
+  {
+    "id": "era-kangxi",
+    "query": "康熙",
+    "expect": {
+      "type": "era",
+      "eraId": "kangxi",
+      "firstYear": 1662,
+      "lastYear": 1722,
+      "totalYears": 61
+    }
+  },
+  {
+    "id": "ey-chongzhen-5",
+    "query": "崇祯五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongzhen",
+      "n": 5,
+      "year": 1632
+    }
+  },
+  {
+    "id": "ey-chongzhen-5-arab",
+    "query": "崇祯5年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongzhen",
+      "n": 5,
+      "year": 1632
+    }
+  },
+  {
+    "id": "ey-chongzhen-5-trad",
+    "query": "崇禎五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongzhen",
+      "n": 5,
+      "year": 1632
+    }
+  },
+  {
+    "id": "ey-chongzhen-1",
+    "query": "崇祯元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongzhen",
+      "n": 1,
+      "year": 1628
+    }
+  },
+  {
+    "id": "ey-chongzhen-17",
+    "query": "崇祯十七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongzhen",
+      "n": 17,
+      "year": 1644
+    }
+  },
+  {
+    "id": "ey-kangxi-1",
+    "query": "康熙元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kangxi",
+      "n": 1,
+      "year": 1662
+    }
+  },
+  {
+    "id": "ey-kangxi-61",
+    "query": "康熙六十一年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kangxi",
+      "n": 61,
+      "year": 1722
+    }
+  },
+  {
+    "id": "ey-qianlong-60",
+    "query": "乾隆六十年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qianlong",
+      "n": 60,
+      "year": 1795
+    }
+  },
+  {
+    "id": "ey-qianlong-1",
+    "query": "乾隆元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qianlong",
+      "n": 1,
+      "year": 1736
+    }
+  },
+  {
+    "id": "ey-guangxu-34",
+    "query": "光绪三十四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "guangxu",
+      "n": 34,
+      "year": 1908
+    }
+  },
+  {
+    "id": "ey-xuantong-3",
+    "query": "宣统三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xuantong",
+      "n": 3,
+      "year": 1911
+    }
+  },
+  {
+    "id": "ey-minguo-1",
+    "query": "民国元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "minguo",
+      "n": 1,
+      "year": 1912
+    }
+  },
+  {
+    "id": "ey-minguo-20",
+    "query": "民国二十年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "minguo",
+      "n": 20,
+      "year": 1931
+    }
+  },
+  {
+    "id": "ey-minguo-38",
+    "query": "民国三十八年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "minguo",
+      "n": 38,
+      "year": 1949
+    }
+  },
+  {
+    "id": "ey-gonghe-1",
+    "query": "共和元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "gonghe",
+      "n": 1,
+      "year": -841
+    }
+  },
+  {
+    "id": "ey-gonghe-14",
+    "query": "共和十四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "gonghe",
+      "n": 14,
+      "year": -828
+    }
+  },
+  {
+    "id": "ey-xuanwang-1",
+    "query": "周宣王元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-xuanwang",
+      "n": 1,
+      "year": -827
+    }
+  },
+  {
+    "id": "ey-xuanwang-46",
+    "query": "周宣王四十六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-xuanwang",
+      "n": 46,
+      "year": -782
+    }
+  },
+  {
+    "id": "ey-youwang-11",
+    "query": "周幽王十一年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-youwang",
+      "n": 11,
+      "year": -771
+    }
+  },
+  {
+    "id": "ey-pingwang-1",
+    "query": "周平王元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-pingwang",
+      "n": 1,
+      "year": -770
+    }
+  },
+  {
+    "id": "ey-xiwang-1",
+    "query": "周僖王元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-xiwang",
+      "n": 1,
+      "year": -681
+    }
+  },
+  {
+    "id": "ey-jingwang2-1",
+    "query": "周敬王元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-jingwang2",
+      "n": 1,
+      "year": -519
+    }
+  },
+  {
+    "id": "ey-nanwang-59",
+    "query": "周赧王五十九年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhou-nanwang",
+      "n": 59,
+      "year": -256
+    }
+  },
+  {
+    "id": "ey-zhong-1",
+    "query": "秦仲元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhong",
+      "n": 1,
+      "year": -844
+    }
+  },
+  {
+    "id": "ey-zhong-4",
+    "query": "秦仲四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhong",
+      "n": 4,
+      "year": -841
+    }
+  },
+  {
+    "id": "ey-ninggong-1",
+    "query": "秦宪公元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-ninggong",
+      "n": 1,
+      "year": -715
+    }
+  },
+  {
+    "id": "ey-mugong-5",
+    "query": "秦穆公五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-mugong",
+      "n": 5,
+      "year": -655
+    }
+  },
+  {
+    "id": "ey-mugong-5-alias",
+    "query": "秦缪公五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-mugong",
+      "n": 5,
+      "year": -655
+    }
+  },
+  {
+    "id": "ey-xiaogong-1",
+    "query": "秦孝公元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-xiaogong",
+      "n": 1,
+      "year": -361
+    }
+  },
+  {
+    "id": "ey-zhaoxiangwang-1",
+    "query": "秦昭襄王元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhaoxiangwang",
+      "n": 1,
+      "year": -306
+    }
+  },
+  {
+    "id": "ey-zhuangxiangwang-3",
+    "query": "秦庄襄王三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhuangxiangwang",
+      "n": 3,
+      "year": -247
+    }
+  },
+  {
+    "id": "ey-shihuang-26",
+    "query": "秦始皇二十六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-shihuang",
+      "n": 26,
+      "year": -221
+    }
+  },
+  {
+    "id": "ey-zhengwang-1",
+    "query": "秦王政元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhengwang",
+      "n": 1,
+      "year": -246
+    }
+  },
+  {
+    "id": "ey-zhengwang-25",
+    "query": "秦王政二十五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-zhengwang",
+      "n": 25,
+      "year": -222
+    }
+  },
+  {
+    "id": "ey-hongwu-31",
+    "query": "洪武三十一年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "hongwu",
+      "n": 31,
+      "year": 1398
+    }
+  },
+  {
+    "id": "ey-hongwu-1",
+    "query": "洪武元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "hongwu",
+      "n": 1,
+      "year": 1368
+    }
+  },
+  {
+    "id": "ey-tianqi-7",
+    "query": "天启七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianqi",
+      "n": 7,
+      "year": 1627
+    }
+  },
+  {
+    "id": "ey-taichang-1",
+    "query": "泰昌元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taichang",
+      "n": 1,
+      "year": 1620
+    }
+  },
+  {
+    "id": "ey-wanli-48",
+    "query": "万历四十八年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "wanli",
+      "n": 48,
+      "year": 1620
+    }
+  },
+  {
+    "id": "ey-wanli-48-trad",
+    "query": "萬曆四十八年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "wanli",
+      "n": 48,
+      "year": 1620
+    }
+  },
+  {
+    "id": "ey-tiancong-6",
+    "query": "天聪六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tiancong",
+      "n": 6,
+      "year": 1632
+    }
+  },
+  {
+    "id": "ey-yongchang-1",
+    "query": "永昌元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "yongchang",
+          "year": 1644
+        },
+        {
+          "eraId": "yongchang-jin",
+          "year": 322
+        },
+        {
+          "eraId": "yongchang-tang",
+          "year": 689
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-jwzy-2",
+    "query": "建武中元二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jianwu-zhongyuan",
+      "n": 2,
+      "year": 57
+    }
+  },
+  {
+    "id": "ey-taichu-1",
+    "query": "太初元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "taichu",
+          "year": -104
+        },
+        {
+          "eraId": "taichu-qianqin",
+          "year": 386
+        },
+        {
+          "eraId": "taichu-xiqin",
+          "year": 388
+        },
+        {
+          "eraId": "taichu-nanliang",
+          "year": 397
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-juzhe-3",
+    "query": "居摄三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "juzhe",
+      "n": 3,
+      "year": 8
+    }
+  },
+  {
+    "id": "ey-chushi-1",
+    "query": "初始元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chushi",
+      "n": 1,
+      "year": 8
+    }
+  },
+  {
+    "id": "ey-jianan-25",
+    "query": "建安二十五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jianan",
+      "n": 25,
+      "year": 220
+    }
+  },
+  {
+    "id": "ey-yankang-1",
+    "query": "延康元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yankang",
+      "n": 1,
+      "year": 220
+    }
+  },
+  {
+    "id": "ey-daoguang-20",
+    "query": "道光二十年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "daoguang",
+      "n": 20,
+      "year": 1840
+    }
+  },
+  {
+    "id": "ey-guangxu-24",
+    "query": "光绪二十四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "guangxu",
+      "n": 24,
+      "year": 1898
+    }
+  },
+  {
+    "id": "ey-xianfeng-11",
+    "query": "咸丰十一年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xianfeng",
+      "n": 11,
+      "year": 1861
+    }
+  },
+  {
+    "id": "ey-tongzhi-13",
+    "query": "同治十三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tongzhi",
+      "n": 13,
+      "year": 1874
+    }
+  },
+  {
+    "id": "ey-yongli-16",
+    "query": "永历十六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yongli",
+      "n": 16,
+      "year": 1662
+    }
+  },
+  {
+    "id": "ey-dashun-1",
+    "query": "大顺元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "daxi-dashun",
+          "year": 1644
+        },
+        {
+          "eraId": "dashun-tang",
+          "year": 890
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-dashun-2",
+    "query": "大顺二年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 2,
+      "candidates": [
+        {
+          "eraId": "daxi-dashun",
+          "year": 1645
+        },
+        {
+          "eraId": "dashun-tang",
+          "year": 891
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-tiancong-10",
+    "query": "天聪十年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tiancong",
+      "n": 10,
+      "year": 1636
+    }
+  },
+  {
+    "id": "ey-chongde-1",
+    "query": "崇德元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "chongde",
+      "n": 1,
+      "year": 1636
+    }
+  },
+  {
+    "id": "ey-shunzhi-18",
+    "query": "顺治十八年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "shunzhi",
+      "n": 18,
+      "year": 1661
+    }
+  },
+  {
+    "id": "ey-jianwu-32",
+    "query": "建武三十二年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 32,
+      "candidates": [
+        {
+          "eraId": "jianwu",
+          "year": 56
+        },
+        {
+          "eraId": "jianwu-jin",
+          "year": null
+        },
+        {
+          "eraId": "jianwu-yuan",
+          "year": null
+        },
+        {
+          "eraId": "jianwu-zhao",
+          "year": null
+        },
+        {
+          "eraId": "jianwu-qi",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-jwzy-1",
+    "query": "建武中元元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jianwu-zhongyuan",
+      "n": 1,
+      "year": 56
+    }
+  },
+  {
+    "id": "ey-shiyuan-7",
+    "query": "始元七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "shiyuan",
+      "n": 7,
+      "year": -80
+    }
+  },
+  {
+    "id": "ey-yuanfeng-1",
+    "query": "元凤元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yuanfeng-zhao",
+      "n": 1,
+      "year": -80
+    }
+  },
+  {
+    "id": "ey-yuankang-5",
+    "query": "元康五年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 5,
+      "candidates": [
+        {
+          "eraId": "yuankang",
+          "year": -61
+        },
+        {
+          "eraId": "yuankang-jin",
+          "year": 295
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-shenjue-1",
+    "query": "神爵元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "shenjue",
+      "n": 1,
+      "year": -61
+    }
+  },
+  {
+    "id": "ey-jianshi-5",
+    "query": "建始五年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 5,
+      "candidates": [
+        {
+          "eraId": "jianshi",
+          "year": -28
+        },
+        {
+          "eraId": "jianshi-houyan",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-heping-1",
+    "query": "河平元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "heping",
+      "n": 1,
+      "year": -28
+    }
+  },
+  {
+    "id": "ey-jianchu-9",
+    "query": "建初九年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 9,
+      "candidates": [
+        {
+          "eraId": "jianchu",
+          "year": 84
+        },
+        {
+          "eraId": "jianchu-qin",
+          "year": 394
+        },
+        {
+          "eraId": "jianchu-xiliang",
+          "year": 413
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-yuanhe-1",
+    "query": "元和元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "yuanhe",
+          "year": 84
+        },
+        {
+          "eraId": "yuanhe-tang",
+          "year": 806
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-yuanhe-4",
+    "query": "元和四年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 4,
+      "candidates": [
+        {
+          "eraId": "yuanhe",
+          "year": 87
+        },
+        {
+          "eraId": "yuanhe-tang",
+          "year": 809
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-zhanghe-1",
+    "query": "章和元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhanghe",
+      "n": 1,
+      "year": 87
+    }
+  },
+  {
+    "id": "ey-yongshou-4",
+    "query": "永寿四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yongshou",
+      "n": 4,
+      "year": 158
+    }
+  },
+  {
+    "id": "ey-yanxi-1",
+    "query": "延熹元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yanxi",
+      "n": 1,
+      "year": 158
+    }
+  },
+  {
+    "id": "ey-zhongping-6",
+    "query": "中平六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhongping",
+      "n": 6,
+      "year": 189
+    }
+  },
+  {
+    "id": "ey-jianwu-1",
+    "query": "建武元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "jianwu",
+          "year": 25
+        },
+        {
+          "eraId": "jianwu-jin",
+          "year": 304
+        },
+        {
+          "eraId": "jianwu-yuan",
+          "year": 317
+        },
+        {
+          "eraId": "jianwu-zhao",
+          "year": 335
+        },
+        {
+          "eraId": "jianwu-qi",
+          "year": 494
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-yuanshi-1",
+    "query": "元始元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yuanshi",
+      "n": 1,
+      "year": 1
+    }
+  },
+  {
+    "id": "ey-jiaqing-25",
+    "query": "嘉庆二十五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jiaqing",
+      "n": 25,
+      "year": 1820
+    }
+  },
+  {
+    "id": "ey-yongzheng-13",
+    "query": "雍正十三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yongzheng",
+      "n": 13,
+      "year": 1735
+    }
+  },
+  {
+    "id": "ey-gaozu-1",
+    "query": "汉高祖元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "han-gaozu",
+      "n": 1,
+      "year": -206
+    }
+  },
+  {
+    "id": "ey-wendi-1",
+    "query": "汉文帝元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "han-wendi",
+      "n": 1,
+      "year": -179
+    }
+  },
+  {
+    "id": "ey-ershi-1",
+    "query": "秦二世元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "qin-ershi",
+      "n": 1,
+      "year": -209
+    }
+  },
+  {
+    "id": "ey-gengshi-1",
+    "query": "更始元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "gengshi",
+          "year": 23
+        },
+        {
+          "eraId": "gengshi-xiqin",
+          "year": 409
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-huanglong-1",
+    "query": "黄龙元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "huanglong",
+          "year": -49
+        },
+        {
+          "eraId": "huanglong-wu",
+          "year": 229
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-suihe-2",
+    "query": "绥和二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "suihe",
+      "n": 2,
+      "year": -7
+    }
+  },
+  {
+    "id": "oor-chongzhen-20",
+    "query": "崇祯二十年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "chongzhen",
+      "min": 1,
+      "max": 17
+    }
+  },
+  {
+    "id": "oor-xuantong-4",
+    "query": "宣统四年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "xuantong",
+      "min": 1,
+      "max": 3
+    }
+  },
+  {
+    "id": "oor-minguo-39",
+    "query": "民国三十九年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "minguo",
+      "min": 1,
+      "max": 38
+    }
+  },
+  {
+    "id": "oor-xuanwang-47",
+    "query": "周宣王四十七年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "zhou-xuanwang",
+      "min": 1,
+      "max": 46
+    }
+  },
+  {
+    "id": "oor-nanwang-60",
+    "query": "周赧王六十年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "zhou-nanwang",
+      "min": 1,
+      "max": 59
+    }
+  },
+  {
+    "id": "oor-shihuang-1",
+    "query": "秦始皇元年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "qin-shihuang",
+      "min": 26,
+      "max": 37
+    }
+  },
+  {
+    "id": "oor-yuanfeng-20",
+    "query": "元凤二十年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "yuanfeng-zhao",
+      "min": 1,
+      "max": 6
+    }
+  },
+  {
+    "id": "inv-zero",
+    "query": "0",
+    "expect": {
+      "type": "invalid"
+    }
+  },
+  {
+    "id": "inv-chongzhen-ling",
+    "query": "崇祯零年",
+    "expect": {
+      "type": "invalid"
+    }
+  },
+  {
+    "id": "inv-garbage",
+    "query": "abc",
+    "expect": {
+      "type": "invalid"
+    }
+  },
+  {
+    "id": "inv-chongzhen-qian",
+    "query": "崇祯前三年",
+    "expect": {
+      "type": "invalid"
+    }
+  },
+  {
+    "id": "fuzzy-chongzhen",
+    "query": "崇真五年",
+    "expect": {
+      "type": "fuzzy",
+      "n": 5,
+      "suggests": [
+        "chongzhen"
+      ]
+    }
+  },
+  {
+    "id": "fuzzy-chongzhen-alone",
+    "query": "崇真",
+    "expect": {
+      "type": "fuzzy",
+      "n": null,
+      "suggests": [
+        "chongzhen"
+      ]
+    }
+  },
+  {
+    "id": "inv-jiazhou",
+    "query": "甲丑年",
+    "expect": {
+      "type": "invalid"
+    }
+  },
+  {
+    "id": "ad-221",
+    "query": "221",
+    "expect": {
+      "type": "ad-year",
+      "year": 221,
+      "ganzhi": "辛丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "huangchu",
+          "n": 2
+        },
+        {
+          "eraId": "zhangwu",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-263",
+    "query": "263",
+    "expect": {
+      "type": "ad-year",
+      "year": 263,
+      "ganzhi": "癸未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "jingyao",
+          "n": 6
+        },
+        {
+          "eraId": "jingyuan",
+          "n": 4
+        },
+        {
+          "eraId": "yanxing",
+          "n": 1
+        },
+        {
+          "eraId": "yongan-wu",
+          "n": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-280",
+    "query": "280",
+    "expect": {
+      "type": "ad-year",
+      "year": 280,
+      "ganzhi": "庚子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "taikang",
+          "n": 1
+        },
+        {
+          "eraId": "tianji",
+          "n": 4
+        },
+        {
+          "eraId": "xianning",
+          "n": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-304",
+    "query": "304",
+    "expect": {
+      "type": "ad-year",
+      "year": 304,
+      "ganzhi": "甲子",
+      "zodiac": "鼠",
+      "eras": [
+        {
+          "eraId": "jianwu-jin",
+          "n": 1
+        },
+        {
+          "eraId": "jianxing-chenghan",
+          "n": 1
+        },
+        {
+          "eraId": "yongan-jin",
+          "n": 1
+        },
+        {
+          "eraId": "yongxing-jin",
+          "n": 1
+        },
+        {
+          "eraId": "yuanxi-han",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-317",
+    "query": "317",
+    "expect": {
+      "type": "ad-year",
+      "year": 317,
+      "ganzhi": "丁丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "jianwu-yuan",
+          "n": 1
+        },
+        {
+          "eraId": "linjia-han",
+          "n": 2
+        },
+        {
+          "eraId": "yuheng-cn",
+          "n": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-420",
+    "query": "420",
+    "expect": {
+      "type": "ad-year",
+      "year": 420,
+      "ganzhi": "庚申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "jianhong",
+          "n": 1
+        },
+        {
+          "eraId": "jiaxing",
+          "n": 4
+        },
+        {
+          "eraId": "taichang-wei",
+          "n": 5
+        },
+        {
+          "eraId": "taiping-yan",
+          "n": 12
+        },
+        {
+          "eraId": "xuanshi",
+          "n": 9
+        },
+        {
+          "eraId": "yongchu-song",
+          "n": 1
+        },
+        {
+          "eraId": "yongjian-xiliang",
+          "n": 1
+        },
+        {
+          "eraId": "yuanxi-jin",
+          "n": 2
+        },
+        {
+          "eraId": "zhenxing",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-439",
+    "query": "439",
+    "expect": {
+      "type": "ad-year",
+      "year": 439,
+      "ganzhi": "己卯",
+      "zodiac": "兔",
+      "eras": [
+        {
+          "eraId": "chenghe",
+          "n": 7
+        },
+        {
+          "eraId": "taiyan",
+          "n": 5
+        },
+        {
+          "eraId": "yuanjia-song",
+          "n": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-581",
+    "query": "581",
+    "expect": {
+      "type": "ad-year",
+      "year": 581,
+      "ganzhi": "辛丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "dading-zhou",
+          "n": 1
+        },
+        {
+          "eraId": "kaihuang",
+          "n": 1
+        },
+        {
+          "eraId": "taijian",
+          "n": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-589",
+    "query": "589",
+    "expect": {
+      "type": "ad-year",
+      "year": 589,
+      "ganzhi": "己酉",
+      "zodiac": "鸡",
+      "eras": [
+        {
+          "eraId": "kaihuang",
+          "n": 9
+        },
+        {
+          "eraId": "zhenming",
+          "n": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-618",
+    "query": "618",
+    "expect": {
+      "type": "ad-year",
+      "year": 618,
+      "ganzhi": "戊寅",
+      "zodiac": "虎",
+      "eras": [
+        {
+          "eraId": "daye",
+          "n": 14
+        },
+        {
+          "eraId": "wude",
+          "n": 1
+        },
+        {
+          "eraId": "yining",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-690",
+    "query": "690",
+    "expect": {
+      "type": "ad-year",
+      "year": 690,
+      "ganzhi": "庚寅",
+      "zodiac": "虎",
+      "eras": [
+        {
+          "eraId": "tianshou",
+          "n": 1
+        },
+        {
+          "eraId": "zaichu",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-713",
+    "query": "713",
+    "expect": {
+      "type": "ad-year",
+      "year": 713,
+      "ganzhi": "癸丑",
+      "zodiac": "牛",
+      "eras": [
+        {
+          "eraId": "kaiyuan",
+          "n": 1
+        },
+        {
+          "eraId": "xiantian",
+          "n": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-755",
+    "query": "755",
+    "expect": {
+      "type": "ad-year",
+      "year": 755,
+      "ganzhi": "乙未",
+      "zodiac": "羊",
+      "eras": [
+        {
+          "eraId": "tianbao-tang",
+          "n": 14
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-960",
+    "query": "960",
+    "expect": {
+      "type": "ad-year",
+      "year": 960,
+      "ganzhi": "庚申",
+      "zodiac": "猴",
+      "eras": [
+        {
+          "eraId": "dabao-nh",
+          "n": 3
+        },
+        {
+          "eraId": "guangzheng",
+          "n": 23
+        },
+        {
+          "eraId": "jianlong",
+          "n": 1
+        },
+        {
+          "eraId": "tianhui-nanhan",
+          "n": 4
+        },
+        {
+          "eraId": "xiande",
+          "n": 7
+        },
+        {
+          "eraId": "yingli",
+          "n": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1279",
+    "query": "1279",
+    "expect": {
+      "type": "ad-year",
+      "year": 1279,
+      "ganzhi": "己卯",
+      "zodiac": "兔",
+      "eras": [
+        {
+          "eraId": "xiangxing",
+          "n": 2
+        },
+        {
+          "eraId": "zhiyuan",
+          "n": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1678",
+    "query": "1678",
+    "expect": {
+      "type": "ad-year",
+      "year": 1678,
+      "ganzhi": "戊午",
+      "zodiac": "马",
+      "eras": [
+        {
+          "eraId": "kangxi",
+          "n": 17
+        },
+        {
+          "eraId": "zhaowu",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1851",
+    "query": "1851",
+    "expect": {
+      "type": "ad-year",
+      "year": 1851,
+      "ganzhi": "辛亥",
+      "zodiac": "猪",
+      "eras": [
+        {
+          "eraId": "taipingtianguo",
+          "n": 1
+        },
+        {
+          "eraId": "xianfeng",
+          "n": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1916",
+    "query": "1916",
+    "expect": {
+      "type": "ad-year",
+      "year": 1916,
+      "ganzhi": "丙辰",
+      "zodiac": "龙",
+      "eras": [
+        {
+          "eraId": "hongxian",
+          "n": 1
+        },
+        {
+          "eraId": "minguo",
+          "n": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "ey-kaihuang-1",
+    "query": "开皇元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kaihuang",
+      "n": 1,
+      "year": 581
+    }
+  },
+  {
+    "id": "ey-kaihuang-9",
+    "query": "开皇九年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kaihuang",
+      "n": 9,
+      "year": 589
+    }
+  },
+  {
+    "id": "ey-wude-1",
+    "query": "武德元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "wude",
+      "n": 1,
+      "year": 618
+    }
+  },
+  {
+    "id": "ey-tianshou-1",
+    "query": "天授元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianshou",
+      "n": 1,
+      "year": 690
+    }
+  },
+  {
+    "id": "ey-kaiyuan-1",
+    "query": "开元元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kaiyuan",
+      "n": 1,
+      "year": 713
+    }
+  },
+  {
+    "id": "ey-taikang-1",
+    "query": "太康元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taikang",
+      "n": 1,
+      "year": 280
+    }
+  },
+  {
+    "id": "ey-tianji-4",
+    "query": "天纪四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianji",
+      "n": 4,
+      "year": 280
+    }
+  },
+  {
+    "id": "ey-shence-1",
+    "query": "神册元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "shence",
+      "n": 1,
+      "year": 916
+    }
+  },
+  {
+    "id": "ey-tianxian-12",
+    "query": "天显十二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianxian",
+      "n": 12,
+      "year": 937
+    }
+  },
+  {
+    "id": "ey-jianlong-1",
+    "query": "建隆元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jianlong",
+      "n": 1,
+      "year": 960
+    }
+  },
+  {
+    "id": "ey-xiande-7",
+    "query": "显德七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xiande",
+      "n": 7,
+      "year": 960
+    }
+  },
+  {
+    "id": "ey-jiande-1",
+    "query": "建德元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jiande",
+      "n": 1,
+      "year": 572
+    }
+  },
+  {
+    "id": "ey-guangzheng-23",
+    "query": "广政二十三年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "guangzheng",
+      "n": 23,
+      "year": 960
+    }
+  },
+  {
+    "id": "ey-xiangxing-2",
+    "query": "祥兴二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xiangxing",
+      "n": 2,
+      "year": 1279
+    }
+  },
+  {
+    "id": "ey-tianyou-4",
+    "query": "天祐四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianyou",
+      "n": 4,
+      "year": 907
+    }
+  },
+  {
+    "id": "ey-yingli-10",
+    "query": "应历十年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yingli",
+      "n": 10,
+      "year": 960
+    }
+  },
+  {
+    "id": "ey-taipingxingguo-4",
+    "query": "太平兴国四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taipingxingguo",
+      "n": 4,
+      "year": 979
+    }
+  },
+  {
+    "id": "ey-baoning-11",
+    "query": "保宁十一年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "baoning",
+      "n": 11,
+      "year": 979
+    }
+  },
+  {
+    "id": "ey-jingde-1",
+    "query": "景德元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jingde",
+      "n": 1,
+      "year": 1004
+    }
+  },
+  {
+    "id": "ey-tonghe-22",
+    "query": "统和二十二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tonghe",
+      "n": 22,
+      "year": 1004
+    }
+  },
+  {
+    "id": "ey-baoyuan-1",
+    "query": "宝元元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "baoyuan",
+      "n": 1,
+      "year": 1038
+    }
+  },
+  {
+    "id": "ey-tianshoulifayan-1",
+    "query": "天授礼法延祚元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianshoulifayan",
+      "n": 1,
+      "year": 1038
+    }
+  },
+  {
+    "id": "ey-xining-2",
+    "query": "熙宁二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xining",
+      "n": 2,
+      "year": 1069
+    }
+  },
+  {
+    "id": "ey-xianyong-5",
+    "query": "咸雍五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xianyong",
+      "n": 5,
+      "year": 1069
+    }
+  },
+  {
+    "id": "ey-shouguo-1",
+    "query": "收国元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "shouguo",
+      "n": 1,
+      "year": 1115
+    }
+  },
+  {
+    "id": "ey-zhenghe-5",
+    "query": "政和五年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhenghe-song",
+      "n": 5,
+      "year": 1115
+    }
+  },
+  {
+    "id": "ey-tianfu-jin-7",
+    "query": "天辅七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "tianfu-jin",
+      "n": 7,
+      "year": 1123
+    }
+  },
+  {
+    "id": "ey-xuanhe-7",
+    "query": "宣和七年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "xuanhe",
+      "n": 7,
+      "year": 1125
+    }
+  },
+  {
+    "id": "ey-jianyan-1",
+    "query": "建炎元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jianyan",
+      "n": 1,
+      "year": 1127
+    }
+  },
+  {
+    "id": "ey-jingkang-2",
+    "query": "靖康二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "jingkang",
+      "n": 2,
+      "year": 1127
+    }
+  },
+  {
+    "id": "ey-yingtian-1",
+    "query": "应天元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "yingtian-xixia",
+      "n": 1,
+      "year": 1206
+    }
+  },
+  {
+    "id": "ey-kaixi-2",
+    "query": "开禧二年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "kaixi",
+      "n": 2,
+      "year": 1206
+    }
+  },
+  {
+    "id": "ey-taihe-jurchen-6",
+    "query": "泰和六年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taihe-jurchen",
+      "n": 6,
+      "year": 1206
+    }
+  },
+  {
+    "id": "ey-duanping-1",
+    "query": "端平元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "duanping",
+      "n": 1,
+      "year": 1234
+    }
+  },
+  {
+    "id": "ey-taipingtianguo-1",
+    "query": "太平天国元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taipingtianguo",
+      "n": 1,
+      "year": 1851
+    }
+  },
+  {
+    "id": "ey-taipingtianguo-14",
+    "query": "太平天国十四年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "taipingtianguo",
+      "n": 14,
+      "year": 1864
+    }
+  },
+  {
+    "id": "ey-hongxian-1",
+    "query": "洪宪元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "hongxian",
+      "n": 1,
+      "year": 1916
+    }
+  },
+  {
+    "id": "ey-zhaowu-1",
+    "query": "昭武元年",
+    "expect": {
+      "type": "era-year",
+      "eraId": "zhaowu",
+      "n": 1,
+      "year": 1678
+    }
+  },
+  {
+    "id": "amb-zhenguan-1",
+    "query": "贞观元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "zhenguan",
+          "year": 627
+        },
+        {
+          "eraId": "zhenguan-xixia",
+          "year": 1101
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianbao-1",
+    "query": "天宝元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "tianbao-tang",
+          "year": 742
+        },
+        {
+          "eraId": "tianbao-wuyue",
+          "year": 908
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianbao-alone",
+    "query": "天宝",
+    "expect": {
+      "type": "ambiguous",
+      "n": null,
+      "candidates": [
+        {
+          "eraId": "tianbao-tang",
+          "year": null
+        },
+        {
+          "eraId": "tianbao-wuyue",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-zhide-1",
+    "query": "至德元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "zhide-chen",
+          "year": 583
+        },
+        {
+          "eraId": "zhide",
+          "year": 756
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-zhiyuan-8",
+    "query": "至元八年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 8,
+      "candidates": [
+        {
+          "eraId": "zhiyuan",
+          "year": 1271
+        },
+        {
+          "eraId": "zhiyuan-hui",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-zhiyuan-16",
+    "query": "至元十六年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 16,
+      "candidates": [
+        {
+          "eraId": "zhiyuan",
+          "year": 1279
+        },
+        {
+          "eraId": "zhiyuan-hui",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianxing-3",
+    "query": "天兴三年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 3,
+      "candidates": [
+        {
+          "eraId": "tianxing-wei",
+          "year": 400
+        },
+        {
+          "eraId": "tianxing-jin",
+          "year": 1234
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianhui-5",
+    "query": "天会五年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 5,
+      "candidates": [
+        {
+          "eraId": "tianhui-nanhan",
+          "year": 961
+        },
+        {
+          "eraId": "tianhui-jin",
+          "year": 1127
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-jianyuan-5",
+    "query": "建元五年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 5,
+      "candidates": [
+        {
+          "eraId": "jianyuan",
+          "year": -136
+        },
+        {
+          "eraId": "jianyuan-jin",
+          "year": null
+        },
+        {
+          "eraId": "jianyuan-han",
+          "year": null
+        },
+        {
+          "eraId": "jianyuan-qianqin",
+          "year": 369
+        },
+        {
+          "eraId": "jianyuan-qi",
+          "year": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-qianheng-1",
+    "query": "乾亨元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "qianheng",
+          "year": 917
+        },
+        {
+          "eraId": "qianheng-liao",
+          "year": 979
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-taiping-1",
+    "query": "太平元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "taiping-wu",
+          "year": 256
+        },
+        {
+          "eraId": "taiping-yan",
+          "year": 409
+        },
+        {
+          "eraId": "taiping-liang",
+          "year": 556
+        },
+        {
+          "eraId": "taiping-liao",
+          "year": 1021
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianfu-1",
+    "query": "天福元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "tianfu-houjin",
+          "year": 936
+        },
+        {
+          "eraId": "tianfu-han",
+          "year": 947
+        }
+      ]
+    }
+  },
+  {
+    "id": "amb-tianhan-1",
+    "query": "天汉元年",
+    "expect": {
+      "type": "ambiguous",
+      "n": 1,
+      "candidates": [
+        {
+          "eraId": "tianhan",
+          "year": -100
+        },
+        {
+          "eraId": "tianhan-shu",
+          "year": 917
+        }
+      ]
+    }
+  },
+  {
+    "id": "oor-kaihuang-21",
+    "query": "开皇二十一年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "kaihuang",
+      "n": 21,
+      "min": 1,
+      "max": 20
+    }
+  },
+  {
+    "id": "oor-shence-8",
+    "query": "神册八年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "shence",
+      "n": 8,
+      "min": 1,
+      "max": 7
+    }
+  },
+  {
+    "id": "oor-taipingtianguo-15",
+    "query": "太平天国十五年",
+    "expect": {
+      "type": "out-of-range",
+      "eraId": "taipingtianguo",
+      "n": 15,
+      "min": 1,
+      "max": 14
+    }
+  },
+  {
+    "id": "era-shence",
+    "query": "神册",
+    "expect": {
+      "type": "era",
+      "eraId": "shence",
+      "firstYear": 916,
+      "lastYear": 922,
+      "totalYears": 7
+    }
+  },
+  {
+    "id": "era-shouguo",
+    "query": "收国",
+    "expect": {
+      "type": "era",
+      "eraId": "shouguo",
+      "firstYear": 1115,
+      "lastYear": 1116,
+      "totalYears": 2
+    }
+  },
+  {
+    "id": "era-yingtian",
+    "query": "应天",
+    "expect": {
+      "type": "era",
+      "eraId": "yingtian-xixia",
+      "firstYear": 1206,
+      "lastYear": 1209,
+      "totalYears": 4
+    }
+  },
+  {
+    "id": "era-taipingtianguo",
+    "query": "太平天国",
+    "expect": {
+      "type": "era",
+      "eraId": "taipingtianguo",
+      "firstYear": 1851,
+      "lastYear": 1864,
+      "totalYears": 14
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "zhou",
+    "name": "周",
+    "fullName": "周",
+    "period": "先秦",
+    "startYear": -841,
+    "endYear": -256,
+    "order": -10,
+    "note": "仅收共和元年（前841）至周赧王五十九年（前256）周王室纪年；厉王以前未收。"
+  },
+  {
+    "id": "qin-guo",
+    "name": "秦国",
+    "fullName": "秦国",
+    "period": "先秦",
+    "startYear": -844,
+    "endYear": -247,
+    "order": -5,
+    "note": "西周至战国诸侯国，收秦仲元年（前844）至庄襄王三年（前247）；秦王政纪年见秦。"
+  },
+  {
+    "id": "qin",
+    "name": "秦",
+    "fullName": "秦",
+    "period": "秦汉",
+    "startYear": -221,
+    "endYear": -206,
+    "order": 1
+  },
+  {
+    "id": "han",
+    "name": "汉",
+    "fullName": "汉",
+    "period": "秦汉",
+    "startYear": -206,
+    "endYear": 220,
+    "order": 2,
+    "note": "含西汉、玄汉、东汉。"
+  },
+  {
+    "id": "xin",
+    "name": "新",
+    "fullName": "新",
+    "period": "秦汉",
+    "startYear": 9,
+    "endYear": 23,
+    "order": 3,
+    "note": "王莽建立的新朝。"
+  },
+  {
+    "id": "sanguo",
+    "name": "三国",
+    "fullName": "三国",
+    "period": "三国两晋南北朝",
+    "startYear": 220,
+    "endYear": 280,
+    "order": 10,
+    "note": "含曹魏、蜀汉、东吴。"
+  },
+  {
+    "id": "jinxi",
+    "name": "晋",
+    "fullName": "晋",
+    "period": "三国两晋南北朝",
+    "startYear": 265,
+    "endYear": 420,
+    "order": 11,
+    "note": "含西晋、东晋；十六国另列。"
+  },
+  {
+    "id": "shiliuguo",
+    "name": "十六国",
+    "fullName": "十六国",
+    "period": "三国两晋南北朝",
+    "startYear": 304,
+    "endYear": 439,
+    "order": 12,
+    "note": "收《十六国春秋》所列十六国。"
+  },
+  {
+    "id": "nanchao",
+    "name": "南朝",
+    "fullName": "南朝",
+    "period": "三国两晋南北朝",
+    "startYear": 420,
+    "endYear": 589,
+    "order": 13,
+    "note": "含刘宋、南齐、南梁、南陈。"
+  },
+  {
+    "id": "beichao",
+    "name": "北朝",
+    "fullName": "北朝",
+    "period": "三国两晋南北朝",
+    "startYear": 386,
+    "endYear": 581,
+    "order": 14,
+    "note": "含北魏、东魏、西魏、北齐、北周。"
+  },
+  {
+    "id": "sui",
+    "name": "隋",
+    "fullName": "隋",
+    "period": "隋唐五代",
+    "startYear": 581,
+    "endYear": 618,
+    "order": 15
+  },
+  {
+    "id": "tang",
+    "name": "唐",
+    "fullName": "唐",
+    "period": "隋唐五代",
+    "startYear": 618,
+    "endYear": 907,
+    "order": 16,
+    "note": "含武周（690—705）。"
+  },
+  {
+    "id": "wudaishiguo",
+    "name": "五代十国",
+    "fullName": "五代十国",
+    "period": "隋唐五代",
+    "startYear": 907,
+    "endYear": 979,
+    "order": 17,
+    "note": "含五代与十国之有年号者。"
+  },
+  {
+    "id": "song",
+    "name": "宋",
+    "fullName": "大宋",
+    "period": "宋辽金西夏",
+    "startYear": 960,
+    "endYear": 1279,
+    "order": 18,
+    "note": "含北宋、南宋。"
+  },
+  {
+    "id": "liao",
+    "name": "辽",
+    "fullName": "辽",
+    "period": "宋辽金西夏",
+    "startYear": 916,
+    "endYear": 1125,
+    "order": 19
+  },
+  {
+    "id": "jin",
+    "name": "金",
+    "fullName": "大金",
+    "period": "宋辽金西夏",
+    "startYear": 1115,
+    "endYear": 1234,
+    "order": 20
+  },
+  {
+    "id": "xixia",
+    "name": "西夏",
+    "fullName": "大夏",
+    "period": "宋辽金西夏",
+    "startYear": 1038,
+    "endYear": 1227,
+    "order": 21
+  },
+  {
+    "id": "dali",
+    "name": "大理",
+    "fullName": "大理国",
+    "period": "宋辽金西夏",
+    "startYear": 937,
+    "endYear": 1253,
+    "order": 22
+  },
+  {
+    "id": "yuan",
+    "name": "元",
+    "fullName": "大元",
+    "period": "元",
+    "startYear": 1206,
+    "endYear": 1368,
+    "order": 23,
+    "note": "1206年建大蒙古国，1271年定国号大元。"
+  },
+  {
+    "id": "ming",
+    "name": "明",
+    "fullName": "大明",
+    "period": "明清",
+    "startYear": 1368,
+    "endYear": 1662,
+    "order": 30,
+    "note": "含南明（1644—1662）。"
+  },
+  {
+    "id": "qing",
+    "name": "清",
+    "fullName": "大清",
+    "period": "明清",
+    "startYear": 1616,
+    "endYear": 1912,
+    "order": 31,
+    "note": "1616年努尔哈赤建后金，1636年皇太极改国号为大清。"
+  },
+  {
+    "id": "dashun",
+    "name": "大顺",
+    "fullName": "大顺",
+    "period": "明清",
+    "startYear": 1644,
+    "endYear": 1645,
+    "order": 32,
+    "note": "李自成建立的政权。"
+  },
+  {
+    "id": "daxi",
+    "name": "大西",
+    "fullName": "大西",
+    "period": "明清",
+    "startYear": 1644,
+    "endYear": 1646,
+    "order": 33,
+    "note": "张献忠建立的政权。"
+  },
+  {
+    "id": "wu-zhou",
+    "name": "吴周",
+    "fullName": "大周",
+    "period": "明清",
+    "startYear": 1673,
+    "endYear": 1681,
+    "order": 34,
+    "note": "吴三桂建立，史称吴周。"
+  },
+  {
+    "id": "taiping",
+    "name": "太平天国",
+    "fullName": "太平天国",
+    "period": "明清",
+    "startYear": 1851,
+    "endYear": 1864,
+    "order": 35
+  },
+  {
+    "id": "roc",
+    "name": "民国",
+    "fullName": "中华民国",
+    "period": "民国",
+    "startYear": 1912,
+    "endYear": 1949,
+    "order": 40
+  }
+]

@@ -1,0 +1,29 @@
+@theme {
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+
+  --color-paper: #f6f1e7;
+  --color-paper-deep: #efe7d6;
+  --color-card: #fbf8f0;
+  --color-ink: #1f1b16;
+  --color-ink-muted: #6b6157;
+  --color-line: #ddd2bf;
+  --color-line-strong: #96805f;
+  --color-ring: #8a5a2b;
+  --color-ring-deep: #6d4520;
+  --color-ring-soft: #e8dcc8;
+  --color-rebel: #7a3b2e;
+  --color-rebel-soft: #f1e2dc;
+
+  /* 时间轴时期色：低饱和纸面色系，同一时期内相邻朝代由 periodColor 提亮区分 */
+  --color-period-xianqin: #ebe2cc;
+  --color-period-qinhan: #dfc9a9;
+  --color-period-weijin: #d2d8c4;
+  --color-period-suitang: #c9d8d4;
+  --color-period-songliao: #cbd2e2;
+  --color-period-yuan: #dccbe0;
+  --color-period-mingqing: #e4c7b2;
+  --color-period-minguo: #d5d0c8;
+
+  --radius-card: 0.75rem;
+}

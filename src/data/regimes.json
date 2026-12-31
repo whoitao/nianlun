@@ -1,0 +1,644 @@
+[
+  {
+    "id": "zhou",
+    "name": "周",
+    "dynastyId": "zhou",
+    "startYear": -841,
+    "endYear": -256,
+    "legitimacy": "main",
+    "note": "共和元年（前841）至赧王五十九年（前256），周王室纪年。"
+  },
+  {
+    "id": "qin-guo",
+    "name": "秦国",
+    "dynastyId": "qin-guo",
+    "startYear": -844,
+    "endYear": -247,
+    "legitimacy": "main",
+    "note": "秦仲元年（前844）至庄襄王三年（前247）；前246年秦王政即位后的纪年见「秦」。"
+  },
+  {
+    "id": "qin",
+    "name": "秦",
+    "dynastyId": "qin",
+    "startYear": -221,
+    "endYear": -206,
+    "legitimacy": "main"
+  },
+  {
+    "id": "xihan",
+    "name": "西汉",
+    "dynastyId": "han",
+    "startYear": -206,
+    "endYear": 8,
+    "legitimacy": "main"
+  },
+  {
+    "id": "xin",
+    "name": "新",
+    "dynastyId": "xin",
+    "startYear": 9,
+    "endYear": 23,
+    "legitimacy": "main"
+  },
+  {
+    "id": "xuanhan",
+    "name": "玄汉",
+    "dynastyId": "han",
+    "startYear": 23,
+    "endYear": 25,
+    "legitimacy": "regime",
+    "note": "更始帝刘玄政权。"
+  },
+  {
+    "id": "donghan",
+    "name": "东汉",
+    "dynastyId": "han",
+    "startYear": 25,
+    "endYear": 220,
+    "legitimacy": "main"
+  },
+  {
+    "id": "ming-main",
+    "name": "明",
+    "dynastyId": "ming",
+    "startYear": 1368,
+    "endYear": 1644,
+    "legitimacy": "main"
+  },
+  {
+    "id": "nanming",
+    "name": "南明",
+    "dynastyId": "ming",
+    "startYear": 1644,
+    "endYear": 1662,
+    "legitimacy": "regime",
+    "note": "1644年福王朱由崧在南京建立，1662年永历帝被俘杀。"
+  },
+  {
+    "id": "houjin",
+    "name": "后金",
+    "dynastyId": "qing",
+    "startYear": 1616,
+    "endYear": 1636,
+    "legitimacy": "main",
+    "note": "清朝前身，1636年皇太极改国号为大清。"
+  },
+  {
+    "id": "qing-main",
+    "name": "清",
+    "dynastyId": "qing",
+    "startYear": 1636,
+    "endYear": 1912,
+    "legitimacy": "main"
+  },
+  {
+    "id": "dashun",
+    "name": "大顺",
+    "dynastyId": "dashun",
+    "startYear": 1644,
+    "endYear": 1645,
+    "legitimacy": "rebel",
+    "note": "李自成政权，年号永昌。"
+  },
+  {
+    "id": "daxi",
+    "name": "大西",
+    "dynastyId": "daxi",
+    "startYear": 1644,
+    "endYear": 1646,
+    "legitimacy": "rebel",
+    "note": "张献忠政权，年号大顺。"
+  },
+  {
+    "id": "roc",
+    "name": "中华民国",
+    "dynastyId": "roc",
+    "startYear": 1912,
+    "endYear": 1949,
+    "legitimacy": "main"
+  },
+  {
+    "id": "wei",
+    "name": "曹魏",
+    "dynastyId": "sanguo",
+    "startYear": 220,
+    "endYear": 280,
+    "legitimacy": "main",
+    "note": "220年曹丕代汉称帝，265年司马炎代魏。"
+  },
+  {
+    "id": "shuhan",
+    "name": "蜀汉",
+    "dynastyId": "sanguo",
+    "startYear": 221,
+    "endYear": 263,
+    "legitimacy": "regime",
+    "note": "刘备於221年称帝，史称蜀汉或季汉。"
+  },
+  {
+    "id": "dongwu",
+    "name": "东吴",
+    "dynastyId": "sanguo",
+    "startYear": 222,
+    "endYear": 280,
+    "legitimacy": "regime",
+    "note": "孙权建立，都建业，280年为西晋所灭。"
+  },
+  {
+    "id": "xijin",
+    "name": "西晋",
+    "dynastyId": "jinxi",
+    "startYear": 265,
+    "endYear": 316,
+    "legitimacy": "main",
+    "note": "265年司马炎代魏建晋，280年灭吴统一，316年亡於汉赵。"
+  },
+  {
+    "id": "dongjin",
+    "name": "东晋",
+    "dynastyId": "jinxi",
+    "startYear": 317,
+    "endYear": 420,
+    "legitimacy": "main",
+    "note": "317年司马睿在建康称晋王，与北方十六国并存。"
+  },
+  {
+    "id": "chenghan",
+    "name": "成汉",
+    "dynastyId": "shiliuguo",
+    "startYear": 304,
+    "endYear": 347,
+    "legitimacy": "regime",
+    "note": "李雄建立，据巴蜀，史称成汉。"
+  },
+  {
+    "id": "qianzhao",
+    "name": "汉赵",
+    "dynastyId": "shiliuguo",
+    "startYear": 304,
+    "endYear": 329,
+    "legitimacy": "regime",
+    "note": "刘渊建国号汉，刘曜改国号赵，史称汉赵或前赵。"
+  },
+  {
+    "id": "qianliang",
+    "name": "前凉",
+    "dynastyId": "shiliuguo",
+    "startYear": 301,
+    "endYear": 376,
+    "legitimacy": "regime",
+    "note": "张轨据凉州，前期沿用西晋建兴年号，张骏起自立年号。"
+  },
+  {
+    "id": "houzhao",
+    "name": "后赵",
+    "dynastyId": "shiliuguo",
+    "startYear": 319,
+    "endYear": 352,
+    "legitimacy": "regime",
+    "note": "石勒建立，据有北方大部，351年后内乱而亡。"
+  },
+  {
+    "id": "qianyan",
+    "name": "前燕",
+    "dynastyId": "shiliuguo",
+    "startYear": 337,
+    "endYear": 370,
+    "legitimacy": "regime",
+    "note": "慕容皝337年称燕王，352年称帝。"
+  },
+  {
+    "id": "qianqin",
+    "name": "前秦",
+    "dynastyId": "shiliuguo",
+    "startYear": 351,
+    "endYear": 394,
+    "legitimacy": "regime",
+    "note": "苻健建立，苻坚时一度统一北方。"
+  },
+  {
+    "id": "houqin",
+    "name": "后秦",
+    "dynastyId": "shiliuguo",
+    "startYear": 384,
+    "endYear": 417,
+    "legitimacy": "regime",
+    "note": "姚苌建立，据关中。"
+  },
+  {
+    "id": "houyan",
+    "name": "后燕",
+    "dynastyId": "shiliuguo",
+    "startYear": 384,
+    "endYear": 407,
+    "legitimacy": "regime",
+    "note": "慕容垂复国，据河北、山东。"
+  },
+  {
+    "id": "xiqin",
+    "name": "西秦",
+    "dynastyId": "shiliuguo",
+    "startYear": 385,
+    "endYear": 431,
+    "legitimacy": "regime",
+    "note": "乞伏国仁建立，据陇西。"
+  },
+  {
+    "id": "houliang",
+    "name": "后凉",
+    "dynastyId": "shiliuguo",
+    "startYear": 386,
+    "endYear": 403,
+    "legitimacy": "regime",
+    "note": "吕光建立，据河西。"
+  },
+  {
+    "id": "nanliang",
+    "name": "南凉",
+    "dynastyId": "shiliuguo",
+    "startYear": 397,
+    "endYear": 414,
+    "legitimacy": "regime",
+    "note": "秃发乌孤建立，据河湟。"
+  },
+  {
+    "id": "beiliang",
+    "name": "北凉",
+    "dynastyId": "shiliuguo",
+    "startYear": 397,
+    "endYear": 439,
+    "legitimacy": "regime",
+    "note": "397年段业建立，401年沮渠蒙逊取而代之，439年为北魏所灭。"
+  },
+  {
+    "id": "nanyan",
+    "name": "南燕",
+    "dynastyId": "shiliuguo",
+    "startYear": 398,
+    "endYear": 410,
+    "legitimacy": "regime",
+    "note": "慕容德建立，据青州。"
+  },
+  {
+    "id": "xiliang",
+    "name": "西凉",
+    "dynastyId": "shiliuguo",
+    "startYear": 400,
+    "endYear": 421,
+    "legitimacy": "regime",
+    "note": "李暠建立，据敦煌、酒泉。"
+  },
+  {
+    "id": "beiyan",
+    "name": "北燕",
+    "dynastyId": "shiliuguo",
+    "startYear": 407,
+    "endYear": 436,
+    "legitimacy": "regime",
+    "note": "高云建立，冯跋继之，据辽西。"
+  },
+  {
+    "id": "xia",
+    "name": "夏",
+    "dynastyId": "shiliuguo",
+    "startYear": 407,
+    "endYear": 431,
+    "legitimacy": "regime",
+    "note": "赫连勃勃建立，史称胡夏，据陕北、关中。"
+  },
+  {
+    "id": "liusong",
+    "name": "刘宋",
+    "dynastyId": "nanchao",
+    "startYear": 420,
+    "endYear": 479,
+    "legitimacy": "main",
+    "note": "420年刘裕代晋建宋，史称刘宋。"
+  },
+  {
+    "id": "nanqi",
+    "name": "南齐",
+    "dynastyId": "nanchao",
+    "startYear": 479,
+    "endYear": 502,
+    "legitimacy": "main",
+    "note": "479年萧道成代宋建齐，史称南齐。"
+  },
+  {
+    "id": "nanliang-nc",
+    "name": "南梁",
+    "dynastyId": "nanchao",
+    "startYear": 502,
+    "endYear": 557,
+    "legitimacy": "main",
+    "note": "502年萧衍代齐建梁，史称南梁。"
+  },
+  {
+    "id": "nanchen",
+    "name": "南陈",
+    "dynastyId": "nanchao",
+    "startYear": 557,
+    "endYear": 589,
+    "legitimacy": "main",
+    "note": "557年陈霸先代梁建陈，589年为隋所灭。"
+  },
+  {
+    "id": "beiwei",
+    "name": "北魏",
+    "dynastyId": "beichao",
+    "startYear": 386,
+    "endYear": 534,
+    "legitimacy": "main",
+    "note": "鲜卑拓跋氏建立，439年统一北方。"
+  },
+  {
+    "id": "beiwei-lang",
+    "name": "北魏（安定王）",
+    "dynastyId": "beichao",
+    "startYear": 531,
+    "endYear": 532,
+    "legitimacy": "regime",
+    "note": "531年高欢立元朗为帝，与节闵帝普泰纪年并行，532年废。"
+  },
+  {
+    "id": "dongwei",
+    "name": "东魏",
+    "dynastyId": "beichao",
+    "startYear": 534,
+    "endYear": 550,
+    "legitimacy": "regime",
+    "note": "534年高欢迁孝静帝至邺，史称东魏。"
+  },
+  {
+    "id": "xiwei",
+    "name": "西魏",
+    "dynastyId": "beichao",
+    "startYear": 535,
+    "endYear": 556,
+    "legitimacy": "regime",
+    "note": "535年宇文泰立元宝炬于长安，史称西魏。"
+  },
+  {
+    "id": "beiqi",
+    "name": "北齐",
+    "dynastyId": "beichao",
+    "startYear": 550,
+    "endYear": 577,
+    "legitimacy": "main",
+    "note": "550年高洋代东魏建齐，史称北齐。"
+  },
+  {
+    "id": "beizhou",
+    "name": "北周",
+    "dynastyId": "beichao",
+    "startYear": 557,
+    "endYear": 581,
+    "legitimacy": "main",
+    "note": "557年宇文觉代西魏建周，史称北周，577年灭北齐统一北方。"
+  },
+  {
+    "id": "sui",
+    "name": "隋",
+    "dynastyId": "sui",
+    "startYear": 581,
+    "endYear": 618,
+    "legitimacy": "main"
+  },
+  {
+    "id": "sui-gong",
+    "name": "隋（恭帝）",
+    "dynastyId": "sui",
+    "startYear": 617,
+    "endYear": 618,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "tang",
+    "name": "唐",
+    "dynastyId": "tang",
+    "startYear": 618,
+    "endYear": 907,
+    "legitimacy": "main",
+    "note": "含武周（690—705）年号。"
+  },
+  {
+    "id": "houliang-wd",
+    "name": "后梁",
+    "dynastyId": "wudaishiguo",
+    "startYear": 907,
+    "endYear": 923,
+    "legitimacy": "main"
+  },
+  {
+    "id": "houtang",
+    "name": "后唐",
+    "dynastyId": "wudaishiguo",
+    "startYear": 923,
+    "endYear": 936,
+    "legitimacy": "main"
+  },
+  {
+    "id": "houjin-wd",
+    "name": "后晋",
+    "dynastyId": "wudaishiguo",
+    "startYear": 936,
+    "endYear": 946,
+    "legitimacy": "main"
+  },
+  {
+    "id": "houhan-wd",
+    "name": "后汉",
+    "dynastyId": "wudaishiguo",
+    "startYear": 947,
+    "endYear": 950,
+    "legitimacy": "main"
+  },
+  {
+    "id": "houzhou",
+    "name": "后周",
+    "dynastyId": "wudaishiguo",
+    "startYear": 951,
+    "endYear": 960,
+    "legitimacy": "main"
+  },
+  {
+    "id": "wu",
+    "name": "吴",
+    "dynastyId": "wudaishiguo",
+    "startYear": 902,
+    "endYear": 937,
+    "legitimacy": "regime",
+    "note": "杨行密建立的吴国，920年起自立年号。"
+  },
+  {
+    "id": "nantang",
+    "name": "南唐",
+    "dynastyId": "wudaishiguo",
+    "startYear": 937,
+    "endYear": 975,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "wuyue",
+    "name": "吴越",
+    "dynastyId": "wudaishiguo",
+    "startYear": 907,
+    "endYear": 978,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "min",
+    "name": "闽",
+    "dynastyId": "wudaishiguo",
+    "startYear": 909,
+    "endYear": 945,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "yin",
+    "name": "殷（王延政）",
+    "dynastyId": "wudaishiguo",
+    "startYear": 943,
+    "endYear": 945,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "nanhan",
+    "name": "南汉",
+    "dynastyId": "wudaishiguo",
+    "startYear": 917,
+    "endYear": 971,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "qianshu",
+    "name": "前蜀",
+    "dynastyId": "wudaishiguo",
+    "startYear": 907,
+    "endYear": 925,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "houshu",
+    "name": "后蜀",
+    "dynastyId": "wudaishiguo",
+    "startYear": 934,
+    "endYear": 965,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "jingnan",
+    "name": "荆南（南平）",
+    "dynastyId": "wudaishiguo",
+    "startYear": 924,
+    "endYear": 963,
+    "legitimacy": "regime",
+    "note": "荆南（南平）先后奉后唐、后晋、后汉、后周、宋年号，未自立年号。"
+  },
+  {
+    "id": "chu",
+    "name": "楚",
+    "dynastyId": "wudaishiguo",
+    "startYear": 927,
+    "endYear": 951,
+    "legitimacy": "regime",
+    "note": "马殷建立的楚（马楚）沿用中原王朝年号，未自立年号。"
+  },
+  {
+    "id": "beihan",
+    "name": "北汉",
+    "dynastyId": "wudaishiguo",
+    "startYear": 951,
+    "endYear": 979,
+    "legitimacy": "regime"
+  },
+  {
+    "id": "beisong",
+    "name": "北宋",
+    "dynastyId": "song",
+    "startYear": 960,
+    "endYear": 1127,
+    "legitimacy": "main"
+  },
+  {
+    "id": "nansong",
+    "name": "南宋",
+    "dynastyId": "song",
+    "startYear": 1127,
+    "endYear": 1279,
+    "legitimacy": "main",
+    "note": "1279年崖山海战后亡。"
+  },
+  {
+    "id": "liao",
+    "name": "辽",
+    "dynastyId": "liao",
+    "startYear": 916,
+    "endYear": 1125,
+    "legitimacy": "regime",
+    "note": "契丹耶律阿保机建立，国号契丹，947年改称辽。"
+  },
+  {
+    "id": "jin",
+    "name": "金",
+    "dynastyId": "jin",
+    "startYear": 1115,
+    "endYear": 1234,
+    "legitimacy": "regime",
+    "note": "女真完颜阿骨打建立。"
+  },
+  {
+    "id": "xixia",
+    "name": "西夏",
+    "dynastyId": "xixia",
+    "startYear": 1038,
+    "endYear": 1227,
+    "legitimacy": "regime",
+    "note": "党项李元昊建立，国号大夏，史称西夏。"
+  },
+  {
+    "id": "dali",
+    "name": "大理",
+    "dynastyId": "dali",
+    "startYear": 937,
+    "endYear": 1253,
+    "legitimacy": "regime",
+    "note": "段氏大理国，937年建国，1253年为蒙古所灭；年号体系繁杂，v1 暂未逐条收录。"
+  },
+  {
+    "id": "yuan",
+    "name": "元",
+    "dynastyId": "yuan",
+    "startYear": 1206,
+    "endYear": 1368,
+    "legitimacy": "main",
+    "note": "1206年建大蒙古国，1271年忽必烈定国号大元，1368年退出中原。"
+  },
+  {
+    "id": "wuzhou",
+    "name": "吴周",
+    "dynastyId": "wu-zhou",
+    "startYear": 1673,
+    "endYear": 1681,
+    "legitimacy": "rebel",
+    "note": "吴三桂建立，史称吴周，1681年为清所平。"
+  },
+  {
+    "id": "taiping",
+    "name": "太平天国",
+    "dynastyId": "taiping",
+    "startYear": 1851,
+    "endYear": 1864,
+    "legitimacy": "rebel",
+    "note": "洪秀全建立的农民政权。"
+  },
+  {
+    "id": "hongxian",
+    "name": "洪宪帝制",
+    "dynastyId": "roc",
+    "startYear": 1916,
+    "endYear": 1916,
+    "legitimacy": "rebel"
+  }
+]
