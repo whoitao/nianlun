@@ -29,9 +29,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # 项目站点 https://<owner>.github.io/<repo>/；若仓库为 <owner>.github.io 或绑定自定义域名，将 BASE_PATH 改为 /
-          BASE_PATH: /${{ github.event.repository.name }}/
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          # 自定义域名 nianlun.whoitao.top 为站点根，故 base 为 /；未绑定自定义域名时应改为 /${{ github.event.repository.name }}/
+          BASE_PATH: /
+          SITE_URL: https://nianlun.whoitao.top
       - name: Configure Pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v6
